@@ -89,6 +89,8 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) - A curated list of awesome computer vision resources
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - A curated reference for robot-learning software, datasets, benchmarks, and hardware.
+
 - [awesome-kan](https://github.com/mintisan/awesome-kan) - A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.
 
 - [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.
