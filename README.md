@@ -340,6 +340,11 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 ## DL Papers
 
+- [DeepLIFT](https://github.com/kundajelab/deeplift) (Deep Learning Important FeaTures) - selecting important input features by decomposing the output prediction by backpropagating the contributions of all neurons in the network to every feature of the input. Multipliers quantify the contribution of delta x to delta t divided by delta t and conform with the chain rule. Separate positive and negative multipliers/contributions. Rescale rule to deal with nonlinearities and saturations. RevealCancel rule. Previous methods include perturbation, backpropagation (saliency maps, guided backpropagation, integrated gradients), Grad-CAM, and Guided CAM. Explains the difference in output from a reference output in terms of the difference of the input from a reference input. Connection to Shapley values. Examples include performance in digit classification and DNA motif analysis. [Slides](https://docs.google.com/file/d/0B15F_QN41VQXSXRFMzgtS01UOU0/edit?filetype=mspresentation&resourcekey=0-4orZ6gxh1_bYx7pGzgn4gA). [Video tutorial](https://youtube.com/playlist?list=PLJLjQOkqSRTP3cLB2cOOi_bQFw6KPGKML&si=mZTBAs5TI30uqabl). <details>
+  <summary>Paper</summary>
+  Shrikumar, Avanti, Peyton Greenside, and Anshul Kundaje. “Learning Important Features through Propagating Activation Differences.” In <i>Proceedings of the 34th International Conference on Machine Learning</i>, edited by Doina Precup and Yee Whye Teh, 70:3145–3153. Proceedings of Machine Learning Research. PMLR, 2017. <a href="https://proceedings.mlr.press/v70/shrikumar17a.html">https://proceedings.mlr.press/v70/shrikumar17a.html</a>.
+</details>
+
 - [Model Context Protocol](https://github.com/security-pride/MCP_Landscape) - analysis of MCP ecosystem, architecture (host, client, server), adoption (Table 1), servers (Table 2), security issues (Table 3) and recommendations. <details>
   <summary>Paper</summary>
   Hou, Xinyi, Yanjie Zhao, Shenao Wang, and Haoyu Wang. “Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions.” ACM Transactions on Software Engineering and Methodology 35, no. 10 (2026): 1–37. https://doi.org/10.1145/3796519.
