@@ -1,4 +1,4 @@
-https://github.com/ed-donner/llm_engineering?tab=readme-ov-file# Machine- and Deep Learning resources
+# Machine- and Deep Learning resources
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com) 
 
@@ -26,9 +26,9 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
     - [Auto ML](#auto-ml)
     - [DL models](#dl-models)
     - [DL projects](#dl-projects)
-      - [Language models](#language-models)
-      - [Audio, music, voice](#audio-music-voice)
-      - [Image, video, vision](#image-video-vision)
+    - [Language models](#language-models)
+    - [Audio, music, voice](#audio-music-voice)
+    - [Image, video, vision](#image-video-vision)
   - [DL Misc](#dl-misc)
 - [Awesome Machine learning](#awesome-machine-learning)
   - [ML Books](#ml-books)
@@ -40,14 +40,13 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-
 # Cheatsheets
 
 - [Artificial-intelligence](https://github.com/Niraj-Lunavat/Artificial-intelligence) - Awesome AI Learning with +100 AI Cheat-Sheets, Free online Books, Top Courses, Best Videos and Lectures, Papers, Tutorials, +99 Researchers, Premium Websites, +121 Datasets, Conferences, Frameworks, Tools
 
 - [Over 200 of the Best Machine Learning, NLP, and Python Tutorials — 2018 Edition](https://medium.com/machine-learning-in-practice/over-200-of-the-best-machine-learning-nlp-and-python-tutorials-2018-edition-dd8cf53cb7dc), [Source](https://twitter.com/iamtrask/status/1318464483883470849?s=20)
 
-- [101 Machine Learning Algorithms for Data Science with Cheat Sheets](https://blog.datasciencedojo.com/machine-learning-algorithms/) - Brief description and R/Python examples of algorithms, categorized into several categories: classification, regression, neural networks, anomaly detection, dimensionality reduction, ensemble learning, clusterint, association rule analysis, regularization
+- [101 Machine Learning Algorithms for Data Science with Cheat Sheets](https://blog.datasciencedojo.com/machine-learning-algorithms/) - Brief description and R/Python examples of algorithms, categorized into several categories: classification, regression, neural networks, anomaly detection, dimensionality reduction, ensemble learning, clustering, association rule analysis, regularization
 
 - [cheatsheets-ai](https://github.com/kailashahirwar/cheatsheets-ai) - Essential Cheat Sheets for deep learning and machine learning researchers
 
@@ -69,19 +68,17 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [stanford-cs-229-machine-learning](https://github.com/afshinea/stanford-cs-229-machine-learning) - VIP cheatsheets for Stanford's CS 229 Machine Learning. [Online version](https://stanford.edu/~shervine/teaching/cs-229/)
 
-- [Machine Learning 101](https://t.co/IgQLSdmuYI?amp=1) - Machine and deep learning overview in 100 slides, or [35-min video](https://www.youtube.com/watch?v=X4I9QmcSEYo) by [Jason Mayers](http://www.jasonmayes.com/). [Tweet](https://twitter.com/iamtrask/status/1327537017891282947?s=20)
+- [Machine Learning 101](https://t.co/IgQLSdmuYI?amp=1) - Machine and deep learning overview in 100 slides, or [35-min video](https://www.youtube.com/watch?v=X4I9QmcSEYo) by [Jason Mayes](http://www.jasonmayes.com/). [Tweet](https://twitter.com/iamtrask/status/1327537017891282947?s=20)
 
-- [Mathematics-for-ML](https://github.com/dair-ai/Mathematics-for-ML) - A collection of resources to learn mathematics for machine learning. Linka to books, videos.
+- [Mathematics-for-ML](https://github.com/dair-ai/Mathematics-for-ML) - A collection of resources to learn mathematics for machine learning. Links to books, videos.
 
 - [Here are 450 Ivy League courses you can take online right now for free](https://www.freecodecamp.org/news/ivy-league-free-online-courses-a0d7ae675869/) blog post by Dhawal Shah with links to free courses in Computer Science, Data Science, Programming, Humanities, Business, Art & Design, Science, Social Sciences, Health & Medicine, Engineering, Mathematics, Education & Teaching, and Personal Development
 
-- [TOP 10 GitHub Repositories for Data Science](https://www.analyticsvidhya.com/blog/2022/01/top-10-github-repositories-for-data-science/) by Analysics Vidhya (Ayushi Gupta)
+- [TOP 10 GitHub Repositories for Data Science](https://www.analyticsvidhya.com/blog/2022/01/top-10-github-repositories-for-data-science/) by Analytics Vidhya (Ayushi Gupta)
 
 - [machine-learning-resource](https://github.com/crazyhottommy/machine-learning-resource) - Machine- and deep learning notes by Ming Tang
 
 # Awesome Deep Learning
-
-- [ai-collection](https://github.com/ai-collection/ai-collection) - The Generative AI Landscape - A Collection of Awesome Generative AI Applications
 
 - [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) - A curated list of awesome Deep Learning tutorials, projects and communities
 
@@ -89,9 +86,9 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) - A curated list of awesome computer vision resources
 
-- [awesome-kan](https://github.com/mintisan/awesome-kan) - A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.
+- [awesome-kan](https://github.com/mintisan/awesome-kan) - A comprehensive collection of KAN (Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.
 
-- [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.
+- [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and open-source models.
 
 - [awesome-local-ai](https://github.com/janhq/awesome-local-ai) - An awesome repository of local AI tools
 
@@ -105,7 +102,7 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [Deep learning with R](https://www.manning.com/books/deep-learning-with-r) by François Chollet (the creator of Keras) with J. J. Allaire (the founder of RStudio and the author of the R interfaces to Keras and TensorFlow), [R notebooks](https://github.com/jjallaire/deep-learning-with-r-notebooks), [Python notebooks](https://github.com/fchollet/deep-learning-with-python-notebooks)
 
-- [Deep Learning with Keras and TensorFlow in R Workflow](https://community.rstudio.com/t/deep-learning-with-keras-and-tensorflow-in-r-workflow-rstudio-conf-2020/49099) by Brad Boehmke. [GutHub repo](https://github.com/rstudio-conf-2020/dl-keras-tf) with Rmd files for data download, code examples, lectures.
+- [Deep Learning with Keras and TensorFlow in R Workflow](https://community.rstudio.com/t/deep-learning-with-keras-and-tensorflow-in-r-workflow-rstudio-conf-2020/49099) by Brad Boehmke. [GitHub repo](https://github.com/rstudio-conf-2020/dl-keras-tf) with Rmd files for data download, code examples, lectures.
 
 - [dlaicourse](https://github.com/lmoroney/dlaicourse) - Deep learning course, TensorFlow, Jupyter notebooks, by Laurence Moroney, Google
 
@@ -115,11 +112,11 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [Learn TensorFlow for Deep Learning: Zero to Mastery book](https://dev.mrdbourke.com/tensorflow-deep-learning/) - All course materials for the Zero to Mastery Deep Learning with TensorFlow course. [GitHub](https://github.com/mrdbourke/tensorflow-deep-learning/), [Video 1](https://www.youtube.com/watch?v=tpCFfeUEGs8) 10h15m, [Video 2](https://www.youtube.com/watch?v=ZUKz4125WNI) 4h.
 
-- [Introduction to Deep Learning](https://pythonprogramming.net/introduction-deep-learning-python-tensorflow-keras/) - Deep Learning basics with Python, TensorFlow and Keras. Several posts, each ncludes video, text and code tutorial
+- [Introduction to Deep Learning](https://pythonprogramming.net/introduction-deep-learning-python-tensorflow-keras/) - Deep Learning basics with Python, TensorFlow and Keras. Several posts, each includes video, text and code tutorial
 
 - [image_classification_keras_tf](https://github.com/ShirinG/image_classification_keras_tf) - Workshop material for Image Classification & Natural Language Processing with Python, Keras and TensorFlow, by [Shirin Glander](https://github.com/ShirinG)
 
-- [keras-workshop](https://github.com/MangoTheCat/keras-workshop) - Keras R workshop, by Doug Ashton. slides, simple examples
+- [keras-workshop](https://github.com/MangoTheCat/keras-workshop) - Keras R workshop, by Doug Ashton. Slides, simple examples
 
 - [Machine Learning with TensorFlow](https://www.manning.com/books/machine-learning-with-tensorflow) and [TensorFlow-Book](https://github.com/BinRoot/TensorFlow-Book) - GitHub with the source code
 
@@ -141,30 +138,27 @@ Machine and AI/deep learning and data analysis resources. Please, [contribute an
 
 - [Workshop-R-Tensorflow-Scientific-Computing](https://github.com/philbowsher/Workshop-R-Tensorflow-Scientific-Computing) - Workshop R for Deep Learning with Tensorflow with Applications in Research & Scientific Computing
 
-
 ## PyTorch
 
-- [Awesome-Pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) - A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries, tutorials etc. [Tweet](https://twitter.com/omarsar0/status/1344007449506885639?s=20)
+- [Awesome-Pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) - A comprehensive list of PyTorch-related content on GitHub, such as different models, implementations, helper libraries, tutorials, etc. [Tweet](https://twitter.com/omarsar0/status/1344007449506885639?s=20)
 
 - [DEEP LEARNING with PyTorch](https://atcold.github.io/pytorch-Deep-Learning/) by Yann LeCun & Alfredo Canziani. Videos, transcripts, slides, practicals. [YouTube playlist](https://www.youtube.com/playlist?list=PLLHTzKZzVU9eaEyErdV26ikyolxOsz6mq)
 
-- [Learn PyTorch for Deep Learning: Zero to Mastery book](https://www.learnpytorch.io/) - Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course. [GitHub](https://github.com/mrdbourke/pytorch-deep-learning/), [Video](https://www.youtube.com/watch?v=Z_ikDlimN6A) 25h36m
+- [Learn PyTorch for Deep Learning: Zero to Mastery book](https://www.learnpytorch.io/) - Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course. [GitHub](https://github.com/mrdbourke/pytorch-deep-learning/), [Video](https://www.youtube.com/watch?v=Z_ikDlimN6A) 25h36m, [Video, freeCodeCamp](https://youtu.be/V_xro1bcAuA) 25h
 
 - [pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial) - PyTorch Tutorial for Deep Learning Researchers. Basic, Intermediate, and Advanced code examples, by Yunjey Choi
-
-- [PyTorch for Deep Learning & Machine Learning – Full Course](https://youtu.be/V_xro1bcAuA) - video course, 25 hours. [GitHub](https://github.com/mrdbourke/pytorch-deep-learning)
 
 - [the-incredible-pytorch](https://github.com/ritchieng/the-incredible-pytorch) - The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch.
 
 - [tutorials](https://github.com/pytorch/tutorials) - official PyTorch tutorials, with videos. [Website](https://pytorch.org/tutorials/)
 
-- [udlbook](https://github.com/udlbook/udlbook) - Understanding Deep Learning - Simon J.D. Prince. Jupyter notebooks with comments, slides, figures. Need to be cloned.
+- [udlbook](https://github.com/udlbook/udlbook) - Understanding Deep Learning - Simon J.D. Prince. Jupyter notebooks with comments, slides, figures. Needs to be cloned.
 
 - [Zero to GANs](https://jovian.ai/learn/deep-learning-with-pytorch-zero-to-gans) - PyTorch, video course and Jupyter notebooks
 
 ## JAX
 
-JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear ALgebra). XLA is a compiler developed by Google to work on TPU units. Jax has Numpy as its higher layer of abstraction, and works the same way on CPU, GPU, and TPU (much faster). 
+JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear Algebra). XLA is a compiler developed by Google to work on TPU units. JAX has NumPy as its higher layer of abstraction, and works the same way on CPU, GPU, and TPU (much faster). 
 
 - [awesome-jax](https://github.com/n2cholas/awesome-jax) - JAX - A curated list of resources
 
@@ -172,11 +166,24 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 ## Graph Neural Networks
 
-- [PyG](https://www.pyg.org/) - a PyTorch library for Graph Neural Networks. [Documentation](https://pytorch-geometric.readthedocs.io/).
+- <a name="graphgym">[GraphGym](https://snap.stanford.edu/gnn-design/)</a> - Design Space for Graph Neural Networks, Platform for designing and evaluating Graph Neural Networks (GNN). [GitHub](https://github.com/snap-stanford/graphgym) <details>
+  <summary>Paper</summary>
+  You, Jiaxuan, Rex Ying, and Jure Leskovec. “Design Space for Graph Neural Networks.” In Advances in Neural Information Processing Systems 33, 17009–21. Curran Associates, 2020. https://proceedings.neurips.cc/paper_files/paper/2020/hash/c5c3d4fe6b2cc463c7d7ecba17cc9de7-Abstract.html.
+</details>
 
-- [CS224W: Machine Learning with Graphs](https://www.youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjhPgdQy7imNkDn) - Youtube playlist with course videos, by Jure Leskovec. Main concepts and deep neural networks training on graphs. [Course website](https://web.stanford.edu/class/cs224w/)
+- <a name="graphsage">[GraphSAGE](https://github.com/williamleif/GraphSAGE)</a> - Representation learning on large graphs using stochastic graph convolutions. Learning on node attributes. Tensorflow implementation, PyTorch available. [Project website](https://snap.stanford.edu/graphsage/) <details>
+  <summary>Paper</summary>
+  Hamilton, William L., Rex Ying, and Jure Leskovec. “Inductive Representation Learning on Large Graphs.” In Advances in Neural Information Processing Systems 30. Curran Associates, 2017. https://proceedings.neurips.cc/paper_files/paper/2017/hash/5dd9db5e033da9c6fb5ba83c7a7ebea9-Abstract.html.
+</details>
 
-- [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://github.com/mdeff/cnn_graph) - CNN framework for graph learning.
+- <a name="cnn-graph">[cnn_graph](https://github.com/mdeff/cnn_graph)</a> - CNN framework for graph learning. <details>
+  <summary>Paper</summary>
+  Defferrard, Michaël, Xavier Bresson, and Pierre Vandergheynst. “Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering.” In Advances in Neural Information Processing Systems 29. Curran Associates, 2016. https://proceedings.neurips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html.
+</details>
+
+- <a name="pyg">[PyG](https://www.pyg.org/)</a> - a PyTorch library for Graph Neural Networks. [Documentation](https://pytorch-geometric.readthedocs.io/).
+
+- [CS224W: Machine Learning with Graphs](https://www.youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjhPgdQy7imNkDn) - YouTube playlist with course videos, by Jure Leskovec. Main concepts and deep neural networks training on graphs. [Course website](https://web.stanford.edu/class/cs224w/)
 
 - [Deep Learning on Graphs](https://web.njit.edu/~ym329/dlg_book/) book by Yao Ma and Jiliang Tang. Basics, methods, applications, and more. English and Chinese versions. [Tweet](https://twitter.com/omarsar0/status/1495783472228716551?s=20&t=1dQPuanBrvUUlP_g-Uo9jQ)
 
@@ -186,19 +193,33 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Graph-Neural-Networks-in-Life-Sciences](https://github.com/dglai/Graph-Neural-Networks-in-Life-Sciences) - five-section tutorial (Jupyter notebooks) on Graph Neural Networks in Life Sciences
 
-- [GraphGym](https://snap.stanford.edu/gnn-design/) - Design Space for Graph Neural Networks, Platform for designing and evaluating Graph Neural Networks (GNN). [GitHub](https://github.com/snap-stanford/graphgym), [Paper](https://arxiv.org/abs/2011.08843)
-
-- [GraphSAGE](https://github.com/williamleif/GraphSAGE) - Representation learning on large graphs using stochastic graph convolutions. Learning on node attributes. Tensorflow implementation, PyTorch available. [Project website](https://snap.stanford.edu/graphsage/), [Paper](https://arxiv.org/abs/1706.02216)
-
 ## Transformers
 
-- [transformers](https://github.com/huggingface/transformers) - Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow, and JAX.
+- Transformer paper. [Illustrated Guide to Transformers Neural Network: A step by step explanation](https://youtu.be/4Bdc55j80l8) - 15 min video. [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html) - PyTorch implementation of the original transformer paper. [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) - blog post by Jay Alammar explaining Transformer architecture. [Tweet](https://twitter.com/iScienceLuvr/status/1471032149100797954?s=20) - best resources to learn Transformers. <details>
+  <summary>Paper</summary>
+  Vaswani, Ashish, Noam Shazeer, Niki Parmar, et al. “Attention Is All You Need.” In Advances in Neural Information Processing Systems 30. Curran Associates, 2017. https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html.
+</details>
+
+- <a name="vit">[Vision Transformer](https://github.com/google-research/vision_transformer)</a> - pure transformer applied to sequences of 16x16 image patches. Architecture experiments. [GitHub](https://github.com/google-research/vision_transformer) references other papers about visual transformers. <details>
+  <summary>Paper</summary>
+  Dosovitskiy, Alexey, Lucas Beyer, Alexander Kolesnikov, et al. “An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale.” Paper presented at the International Conference on Learning Representations (ICLR), 2021. https://openreview.net/forum?id=YicbFdNTTy.
+</details>
+
+- <a name="bert">[BERT](https://github.com/google-research/bert)</a>, Bidirectional Encoder Representations from Transformers, for natural language processing tasks. Model architecture, implemented using TensorFlow. Applications - Masked Language Model, next sentence prediction. Excels in several benchmarks. [Pretrained models and code](https://github.com/google-research/bert). See also [BioBert](https://github.com/dmis-lab/biobert) <details>
+  <summary>Paper</summary>
+  Devlin, Jacob, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. “BERT: Pre-Training of Deep Bidirectional Transformers for Language Understanding.” In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), 4171–86. Association for Computational Linguistics, 2019. https://doi.org/10.18653/v1/N19-1423.
+</details>
+
+- <a name="hf-transformers">[transformers](https://github.com/huggingface/transformers)</a> - Transformers: State-of-the-art Machine Learning for Pytorch, TensorFlow, and JAX.
 
 - [Treasure-of-Transformers](https://github.com/ashishpatel26/Treasure-of-Transformers) - Awesome Treasure of Transformers Models for Natural Language processing contains papers, videos, blogs, official repo along with colab Notebooks.
 
-- Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. “[Attention Is All You Need](https://arxiv.org/abs/1706.03762v5),” arXiv:1706.03762, 6 Dec 2017 - Transformer paper. [Illustrated Guide to Transformers Neural Network: A step by step explanation](https://youtu.be/4Bdc55j80l8) - 15 min video. [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html) - PyTorch implementation of the original transformer paper. [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) - blog post by Jay Alammar explaining Transformer architecture. [Tweet](https://twitter.com/iScienceLuvr/status/1471032149100797954?s=20) - best resources to learn Transformers
-
 ## DL Books
+
+- [The Matrix Calculus You Need For Deep Learning](https://explained.ai/matrix-calculus/) - matrix calculus for understanding the training of deep neural networks. [Mirror](http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html). <details>
+  <summary>Paper</summary>
+  Parr, Terence, and Jeremy Howard. “The Matrix Calculus You Need for Deep Learning.” arXiv:1802.01528. Preprint, arXiv, July 2, 2018. https://doi.org/10.48550/arXiv.1802.01528.
+</details>
 
 - [influential-cs-books](https://github.com/cs-books/influential-cs-books) - Most influential books on Computer Science/programming
 
@@ -206,13 +227,13 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Deep Learning for Molecules and Materials](https://whitead.github.io/dmol-book/intro.html), [Tweet](https://twitter.com/thedataprof/status/1427667925436039170?s=20)
 
-- [The Deep Learning textbook](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio and Aaron Courville. Includes lectures in `.key` and `.pdf` formats, [videos discussing different chapters](https://www.youtube.com/channel/UCF9O8Vj-FEbRDA5DcDGz-Pg/videos). https://www.deeplearningbook.org/
+- [The Deep Learning textbook](https://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio and Aaron Courville. Includes lectures in `.key` and `.pdf` formats, [videos discussing different chapters](https://www.youtube.com/channel/UCF9O8Vj-FEbRDA5DcDGz-Pg/videos). [Book PDF](https://github.com/janishar/mit-deep-learning-book-pdf)
 
 - [The Math Behind Artificial Intelligence: A Guide to AI Foundations [Full Book]](https://www.freecodecamp.org/news/the-math-behind-artificial-intelligence-book/) - Free book teaching the math behind AI with plain English explanations and Python code examples. [GitHub](http://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations)
 
 - [Fundamentals-of-Deep-Learning-Book](https://github.com/darksigma/Fundamentals-of-Deep-Learning-Book) - Python code companion to the O'Reilly "[Fundamentals of Deep Learning](http://shop.oreilly.com/product/0636920039709.do)" book
 
-- [Dive into Deep Learning](https://d2l.ai/) - An interactive deep learning book with code, math, and discussions, based on [MXNet](https://mxnet.apache.org/), useful as general learning material. https://d2l.ai/
+- [Dive into Deep Learning](https://d2l.ai/) - An interactive deep learning book with code, math, and discussions, based on [MXNet](https://mxnet.apache.org/), useful as general learning material. [Jupyter notebooks](https://github.com/d2l-ai/d2l-en)
 
 - [Grokking-Deep-Learning](https://github.com/iamtrask/Grokking-Deep-Learning) - Python code for the "[Grokking Deep Learning](https://www.manning.com/books/grokking-deep-learning)" book by Andrew Trask 
 
@@ -222,8 +243,6 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [reinforcement-learning-an-introduction](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) - Python code for Sutton & Barto's book "[Reinforcement Learning: An Introduction (2nd Edition)](http://incompleteideas.net/book/the-book-2nd.html)"
 
-- [The Matrix Calculus You Need For Deep Learning](http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html) paper by Terence Parr and Jeremy Howard
-
 - [Algorithms for Convex Optimization](https://convex-optimization.github.io), by Nisheeth K. Vishnoi. [PDF](https://convex-optimization.github.io/ACO-v1.pdf), [Tweet](https://twitter.com/NisheethVishnoi/status/1300487896894443521?s=20) 
 
 - [what_are_embeddings](https://github.com/veekaybee/what_are_embeddings) - A deep dive into embeddings starting from fundamentals, online and PDF.
@@ -232,7 +251,7 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [courses](https://github.com/SkalskiP/courses) - a curated collection of links to various courses and resources about Artificial Intelligence (AI).
 
-- [NYU-DLFL22](https://atcold.github.io/NYU-DLFL22/) - NYU Deep Learning Fall 2022, by Alfredo Canziani & Yann LeCun. Videos, slides, Jupyter notebooks. Links to previous material. [GitHub](https://github.com/Atcold/NYU-DLFL22), [Youtube](https://www.youtube.com/@alfcnz/videos).
+- [NYU-DLFL22](https://atcold.github.io/NYU-DLFL22/) - NYU Deep Learning Fall 2022, by Alfredo Canziani & Yann LeCun. Videos, slides, Jupyter notebooks. Links to previous material. [GitHub](https://github.com/Atcold/NYU-DLFL22), [YouTube](https://www.youtube.com/@alfcnz/videos).
 
 - [AI-For-Beginners](https://microsoft.github.io/AI-For-Beginners/) - 12 Weeks, 24 Lessons, AI for All! PyTorch, Keras/Tensorflow, notebooks. Computer vision, natural language processing, extras. [GitHub](https://github.com/microsoft/AI-For-Beginners)
 
@@ -242,11 +261,9 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [ml-road-map](https://github.com/loganthorneloe/ml-road-map) - The most streamlined road map to learn ML for free. Links to free resources covering topics from general programming to language models.
 
-- [The Matrix Calculus You Need For Deep Learning](https://explained.ai/matrix-calculus/) by Terence Parr and Jeremy Howard.
-
 - [CS231n](http://cs231n.stanford.edu/schedule.html) - Convolutional Neural Networks for Visual Recognition course, by Fei-Fei Li, Ranjay Krishna, Danfei Xu, at Stanford. Lecture slides, additional material, Colab notebooks. [GitHub](https://github.com/cs231n/cs231n.github.io)
 
-- [t81_558_deep_learning](https://github.com/jeffheaton/t81_558_deep_learning) - Washington University (in St. Louis) Course T81-558: Applications of Deep Neural Networks, by Jeff Heaton. [Youtube](https://www.youtube.com/playlist?list=PLjy4p-07OYzulelvJ5KVaT2pDlxivl_BN). 2025 edition: [GitHub](https://github.com/jeffheaton/app_deep_learning), [Youtube playlist](https://www.youtube.com/playlist?list=PLjy4p-07OYzuy_lHcRW8lPTLPTTOmUpmi)
+- [t81_558_deep_learning](https://github.com/jeffheaton/t81_558_deep_learning) - Washington University (in St. Louis) Course T81-558: Applications of Deep Neural Networks, by Jeff Heaton. [YouTube](https://www.youtube.com/playlist?list=PLjy4p-07OYzulelvJ5KVaT2pDlxivl_BN). 2025 edition: [GitHub](https://github.com/jeffheaton/app_deep_learning), [YouTube playlist](https://www.youtube.com/playlist?list=PLjy4p-07OYzuy_lHcRW8lPTLPTTOmUpmi)
 
 - [CS685: Advanced Natural Language Processing](https://www.youtube.com/playlist?list=PLWnsVgP6CzadmQX6qevbar3_vDBioWHJL), [Tweet](https://twitter.com/omarsar0/status/1384214802214526984?s=20)
 
@@ -256,8 +273,7 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Colah's blog, articles on neural networks, visualization](https://colah.github.io/) - Illustrated and highly informative posts on types of neural networks and their applications by Christopher Olah
 
-- [Introduction to Deep Learning course, D2L, Berkeley STAT 157](https://courses.d2l.ai/berkeley-stat-157/index.html),  [Jupyter notebooks](https://courses.d2l.ai/berkeley-stat-157/syllabus.html), [GitHub repository with slides and notebooks](https://github.com/d2l-ai/berkeley-stat-157), [Video course](https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW)
-    - [d2l.ai](https://d2l.ai) - Dive into Deep Learning: An interactive deep learning book with code, math, and discussions, based on the NumPy interface, [Jupyter notebooks](https://github.com/d2l-ai/d2l-en)
+- [Introduction to Deep Learning course, D2L, Berkeley STAT 157](https://courses.d2l.ai/berkeley-stat-157/index.html),  [Jupyter notebooks](https://courses.d2l.ai/berkeley-stat-157/syllabus.html), [GitHub repository with slides and notebooks](https://github.com/d2l-ai/berkeley-stat-157), by Alex Smola, [Video course](https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW)
     - [Mathematics for Deep Learning, d2l.ai](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/index.html) - systematic deep learning math, linear algebra and matrix operations, eigendecomposition, single- and multivariable calculus, integral calculus, maximum likelihood and optimization, statistics (random variables, distributions, naive Bayes), information theory
 
 - [OxML-GenAI](https://github.com/pcpp94/OxML-GenAI) - material from Oxford ML Generative AI course
@@ -266,7 +282,7 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Step-by-step guides to learn Applied Machine Learning](https://machinelearningmastery.com/start-here/) - Machine Learning Mastery web site aggregating structured posts for beginner and intermediate machine learning users, deep learning
 
-- [Stanford Computer Science courses CS221/229/230](https://stanford.edu/~shervine/teaching/cs-221/) ― Several GitBook-formatted courses on Artificial Intelligence, machine learnint, deep learning
+- [Stanford Computer Science courses CS221/229/230](https://stanford.edu/~shervine/teaching/cs-221/) ― Several GitBook-formatted courses on Artificial Intelligence, machine learning, deep learning
 
 - [Machine Learning courses by Thorsten Joachims](https://www.cs.cornell.edu/people/tj/) - Thorsten Joachims' home page with links to courses and more. CS4780/CS5780 Machine Learning for Intelligent Systems, CS6780 Advanced Machine Learning, and more. Videos and slides
 
@@ -278,7 +294,7 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Deep Learning in Computer Vision](https://www.cs.ryerson.ca/~kosta/CP8309-F2018/index.html) with Prof. Kosta Derpanis (Ryerson University)
 
-- [DeepLearningProject](https://github.com/Spandan-Madan/DeepLearningProject) - An in-depth machine learning tutorial introducing readers to a whole machine learning pipeline from scratch, by Spandan Madan,Visual Computing Group, Harvard University. Python
+- [DeepLearningProject](https://github.com/Spandan-Madan/DeepLearningProject) - An in-depth machine learning tutorial introducing readers to a whole machine learning pipeline from scratch, by Spandan Madan, Visual Computing Group, Harvard University. Python
 
 - [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) - Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained, by Oleksii Trekhleb. [Medium blog post](https://medium.com/datadriveninvestor/homemade-machine-learning-in-python-ed77c4d6e25b)
 
@@ -292,7 +308,7 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [stat479-deep-learning-ss19](https://github.com/rasbt/stat479-deep-learning-ss19) - Course material for STAT 479: Deep Learning (SS 2019) taught by Sebastian Raschka at University Wisconsin-Madison, pdf slides
 
-- [UvA deep learning tutorials](https://uvadlc-notebooks.readthedocs.io/en/latest/) - upyter notebook tutorials for teaching the Deep Learning Course at the University of Amsterdam (MSc AI), Fall 2022/Spring 2022. PyTorch, JAX. [GitHub](https://github.com/phlippe/uvadlc_notebooks), [YouTube](https://www.youtube.com/playlist?list=PLdlPlO1QhMiAkedeu0aJixfkknLRxk1nA)
+- [UvA deep learning tutorials](https://uvadlc-notebooks.readthedocs.io/en/latest/) - Jupyter notebook tutorials for teaching the Deep Learning Course at the University of Amsterdam (MSc AI), Fall 2022/Spring 2022. PyTorch, JAX. [GitHub](https://github.com/phlippe/uvadlc_notebooks), [YouTube](https://www.youtube.com/playlist?list=PLdlPlO1QhMiAkedeu0aJixfkknLRxk1nA)
 
 ## DL Videos
 
@@ -314,25 +330,19 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Coursera Neural Networks for Machine Learning — Geoffrey Hinton](https://www.youtube.com/playlist?list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9) - Video course of short lectures introducing theoretical foundations of machine learning
 
-- [Introduction to Deep Learning course, D2L, Berkeley STAT 157, video lectures](https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW) by Alex Smola. Accompanies the https://d2l.ai/ book
-
 - [Machine Learning & Deep Learning Fundamentals, by DeepLizard](https://www.youtube.com/playlist?list=PLZbbT5o_s2xq7LwI2y8_QtvuXZedL6tQU) - information-dense short videos about fundamentals and math behind neural networks. [Blog posts](https://deeplizard.com/learn/video/gZmobeGL0Yg)
 
 - [Brandon Rohrer's YouTube channel](https://www.youtube.com/user/BrandonRohrer) - short videos about basics of deep learning and neural networks
 
 - [Undergraduate machine learning at UBC 2012](https://www.youtube.com/playlist?list=PLE6Wd9FR--Ecf_5nCbnSQMHqORpiChfJf&feature=view_all) by Nando de Freitas. [Slides](http://www.cs.ubc.ca/~nando/340-2012/lectures.php)
 
- - [Deep learning at Oxford 2015](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu) by Nando de Freitas. [Slides](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/)
-
-- [Undergraduate machine learning at UBC 2012](https://www.youtube.com/playlist?list=PLE6Wd9FR--Ecf_5nCbnSQMHqORpiChfJf&feature=view_all) by Nando de Freitas. [Slides](http://www.cs.ubc.ca/~nando/340-2012/lectures.php)
-
- - [Deep learning at Oxford 2015](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu) by Nando de Freitas. [Slides](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/)
+- [Deep learning at Oxford 2015](https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu) by Nando de Freitas. [Slides](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/)
 
 - [Heroes of Deep Learning, Interviews](https://www.youtube.com/playlist?list=PLfsVAYSMwsksjfpy8P2t_I52mugGeA5gR) by Andrew Ng. 
 
 - [Advanced Deep Learning & Reinforcement Learning](https://www.youtube.com/playlist?list=PLqYmG7hTraZDNJre23vqCGIVpfZ_K2RZs) - a video-course on deep RL taught at @UCL by DeepMind researchers
 
-- [Weights & Biases video and code tutorials](https://www.wandb.com/tutorials) - Short videos and text with Python code for individual topics, by Lukas Biewald. [GitHub repo](https://github.com/lukas/ml-class) with code. [Weights & Biases Youtube channel](https://www.youtube.com/channel/UCBp3w4DCEC64FZr4k9ROxig)
+- [Weights & Biases video and code tutorials](https://www.wandb.com/tutorials) - Short videos and text with Python code for individual topics, by Lukas Biewald. [GitHub repo](https://github.com/lukas/ml-class) with code. [Weights & Biases YouTube channel](https://www.youtube.com/channel/UCBp3w4DCEC64FZr4k9ROxig)
 
 - [UCL Course on Reinforcement Learning](http://davidsilver.uk/teaching/) by David Silver. Slides and video lectures
 
@@ -340,9 +350,14 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 ## DL Papers
 
-- [DeepLIFT](https://github.com/kundajelab/deeplift) (Deep Learning Important FeaTures) - selecting important input features by decomposing the output prediction by backpropagating the contributions of all neurons in the network to every feature of the input. Multipliers quantify the contribution of delta x to delta t divided by delta t and conform with the chain rule. Separate positive and negative multipliers/contributions. Rescale rule to deal with nonlinearities and saturations. RevealCancel rule. Previous methods include perturbation, backpropagation (saliency maps, guided backpropagation, integrated gradients), Grad-CAM, and Guided CAM. Explains the difference in output from a reference output in terms of the difference of the input from a reference input. Connection to Shapley values. Examples include performance in digit classification and DNA motif analysis. [Slides](https://docs.google.com/file/d/0B15F_QN41VQXSXRFMzgtS01UOU0/edit?filetype=mspresentation&resourcekey=0-4orZ6gxh1_bYx7pGzgn4gA). [Video tutorial](https://youtube.com/playlist?list=PLJLjQOkqSRTP3cLB2cOOi_bQFw6KPGKML&si=mZTBAs5TI30uqabl). <details>
+- Classical deep learning review. Areas of application, historical development, principles of supervised learning, stochastic gradient descent (Figure 1 - illustration of forward and backpropagation, with equations), convolutional neural networks for image recognition and in other areas, language processing, recurrent neural networks, LSTMs. <details>
   <summary>Paper</summary>
-  Shrikumar, Avanti, Peyton Greenside, and Anshul Kundaje. “Learning Important Features through Propagating Activation Differences.” In <i>Proceedings of the 34th International Conference on Machine Learning</i>, edited by Doina Precup and Yee Whye Teh, 70:3145–3153. Proceedings of Machine Learning Research. PMLR, 2017. <a href="https://proceedings.mlr.press/v70/shrikumar17a.html">https://proceedings.mlr.press/v70/shrikumar17a.html</a>.
+  LeCun, Yann, Yoshua Bengio, and Geoffrey Hinton. “Deep Learning.” Nature 521, no. 7553 (2015): 436–44. https://doi.org/10.1038/nature14539.
+</details>
+
+- Deep overview of deep learning history. Year-by-year description of types of DL, approaches, algorithmic (backpropagation) improvements, problems, and solutions. <details>
+  <summary>Paper</summary>
+  Schmidhuber, Jürgen. “Deep Learning in Neural Networks: An Overview.” Neural Networks 61 (January 2015): 85–117. https://doi.org/10.1016/j.neunet.2014.09.003.
 </details>
 
 - [Model Context Protocol](https://github.com/security-pride/MCP_Landscape) - analysis of MCP ecosystem, architecture (host, client, server), adoption (Table 1), servers (Table 2), security issues (Table 3) and recommendations. <details>
@@ -350,19 +365,59 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
   Hou, Xinyi, Yanjie Zhao, Shenao Wang, and Haoyu Wang. “Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions.” ACM Transactions on Software Engineering and Methodology 35, no. 10 (2026): 1–37. https://doi.org/10.1145/3796519.
 </details>
 
-- [Paper2Agent](https://github.com/jmiao24/Paper2Agent) - converting papers into agents by constructing a model context protocol (MCP) server (Paper2Skill, Paper2MCP). Implemented with Claude Code. Outperforms [Biomni](https://biomni.stanford.edu/). [AlphaGenome](https://github.com/google-deepmind/alphagenome) agent for variant analysis, 22 MCP tools. [Scanpy](https://github.com/scverse/scanpy) agent for single-cell analysis, 7 tools. [TISSUE](https://github.com/sunericd/TISSUE) (Transcript Imputation with Spatial Single-cell Uncertainty Estimation) agent. Tested on 100 papers. Agents can be hosted at https://huggingface.co/spaces. [GitHub](https://github.com/jmiao24/Paper2Agent) explaining how parts play together. [Online paper2agent.ai](https://paper2agent.ai/live). <details>
+- <a name="paper2agent">[Paper2Agent](https://github.com/jmiao24/Paper2Agent)</a> - converting papers into agents by constructing a model context protocol (MCP) server (Paper2Skill, Paper2MCP). Implemented with Claude Code. Outperforms [Biomni](#biomni). [AlphaGenome](#alphagenome) agent for variant analysis, 22 MCP tools. [Scanpy](https://github.com/scverse/scanpy) agent for single-cell analysis, 7 tools. [TISSUE](https://github.com/sunericd/TISSUE) (Transcript Imputation with Spatial Single-cell Uncertainty Estimation) agent. Tested on 100 papers. Agents can be hosted at https://huggingface.co/spaces. [GitHub](https://github.com/jmiao24/Paper2Agent) explaining how parts play together. [Online paper2agent.ai](https://paper2agent.ai/live). <details>
   <summary>Paper</summary>
-  Miao, Jiacheng, Joe R. Davis, Yaohui Zhang, Jonathan K. Pritchard, and James Zou. “Reimagining Research Papers as Interactive and Reliable AI Agents.” Nature, ahead of print, September 16, 2026. https://doi.org/10.1038/s41586-026-11044-y.
+  Miao, Jiacheng, Joe R. Davis, Yaohui Zhang, Jonathan K. Pritchard, and James Zou. “Reimagining Research Papers as Interactive and Reliable AI Agents.” Nature 658, no. 8138 (2026): 1272–80. https://doi.org/10.1038/s41586-026-11044-y.
 </details>
 
-- <a id="hnet">[HNet](https://github.com/goombalab/hnet)</a> - Hierarchical network (U-net-inspired, tokenization-free architecture for end-to-end sequencing modeling. Raw data processed by encoder (SSM, Mamba-2 layers, downsampled, passed through the main network (Transformer layers, can itself be an H-net), and upsampled by a decoder (a smoothing module and an upsampler). Novel dynamic chunking (a routing module for boundary prediction and a downsampler module retaining those boundaries). Dynamically predicts chunking boundaries as spots where the embeddings of nearby tokens diverge, and those boundaries are selected for processing. Careful sequence of projection and normalization, adjustment of optimization parameters for each layer, regularization, other techniques for hierarchical sequence modeling and training. Outperforms MambaByte, LlamaByte, SpaceByte and its modifications (HellaSwag, high computational efficiency. [HuggingFace](https://huggingface.co/cartesia-ai). <details>
+- <a name="biomni">[Biomni](https://biomni.stanford.edu/)</a> - biomedical AI agent for research. 150 tools for various analyses, 59 databases, 105 software packages. The environment component (E1) and the agent component (A1) to use the environment (built using [CodeAct](https://github.com/xingyaoww/code-act)). Benchmarked on Humanity's Last Exam (HLE), LAB-Bench, outperforms 6 baselines (base LLM, coding agent, literature agent). Tested on 8 biomedical benchmarks (genetics, genomics, microbiology, pharmacology, clinical medicine), details of each. [GitHub](https://github.com/snap-stanford/biomni). <details>
   <summary>Paper</summary>
-  Hwang, Sukjun, Brandon Wang, and Albert Gu. “Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.” arXiv:2507.07955. Preprint, arXiv, July 15, 2025. https://doi.org/10.48550/arXiv.2507.07955.
+  Huang, Kexin, Serena Zhang, Hanchen Wang, et al. “Autonomous Biomedical Research with an Artificial Intelligence Agent.” Science 393, no. 6813 (2026): eadz4351. https://doi.org/10.1126/science.adz4351.
 </details>
 
-- [Vision Transformer](https://github.com/google-research/vision_transformer) - pure transformer applied to sequences of 16x16 image patches. Architecture experiments. [GitHub](https://github.com/google-research/vision_transformer) references other papers about visual transformers. <details>
+- <a name="hnet">[HNet](https://github.com/goombalab/hnet)</a> - Hierarchical network, a U-net-inspired, tokenization-free architecture for end-to-end sequence modeling. Raw data is processed by an encoder (SSM, [Mamba](#mamba)-2 layers), downsampled, passed through the main network (Transformer layers, can itself be an H-net), and upsampled by a decoder (a smoothing module and an upsampler). Novel dynamic chunking (a routing module for boundary prediction and a downsampler module retaining those boundaries). Dynamically predicts chunking boundaries as spots where the embeddings of nearby tokens diverge, and those boundaries are selected for processing. Careful sequence of projection and normalization, adjustment of optimization parameters for each layer, regularization, other techniques for hierarchical sequence modeling and training. Outperforms MambaByte, LlamaByte, SpaceByte and its modifications (HellaSwag), high computational efficiency. [HuggingFace](https://huggingface.co/cartesia-ai). <details>
   <summary>Paper</summary>
-  Dosovitskiy, Alexey, Lucas Beyer, Alexander Kolesnikov, et al. “An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale.” arXiv:2010.11929. Preprint, arXiv, June 3, 2021. https://doi.org/10.48550/arXiv.2010.11929.
+  Hwang, Sukjun, Brandon Wang, and Albert Gu. “Dynamic Chunking for End-to-End Hierarchical Sequence Modeling.” Paper presented at the International Conference on Learning Representations (ICLR), 2026. https://iclr.cc/virtual/2026/poster/10008794.
+</details>
+
+- <a name="textgrad">[TextGrad](https://github.com/zou-group/textgrad)</a> - text (prompt) optimization by backpropagating LLM-generated feedback. Each AI system is transformed into a computational graph where components exchange text, code, and images through complex (not necessarily differentiable) functions. TextGrad generates feedback in the form of text to guide the modifications of unstructured variables in a system - textual gradient descent analogy. Tested on LeetCode Hard, Google-proof Question Answering (GPQA), Massive Multitask Language Understanding (MMLU), MathVista, ScienceQA, GSM8k datasets. Outperforms Reflexion, OPRO, DSPy. <details>
+  <summary>Paper</summary>
+  Yuksekgonul, Mert, Federico Bianchi, Joseph Boen, Sheng Liu, Pan Lu, Zhi Huang, Carlos Guestrin, and James Zou. “Optimizing Generative AI by Backpropagating Language Model Feedback.” Nature 639, no. 8055 (March 20, 2025): 609–16. https://doi.org/10.1038/s41586-025-08661-4.
+</details>
+
+- [Scientific-LLM-Survey](https://github.com/HICAI-ZJU/Scientific-LLM-Survey) - Scientific Large Language Models: A Survey on Biological & Chemical Domains <details>
+  <summary>Paper</summary>
+  Zhang, Qiang, Keyan Ding, Tianwen Lv, et al. “Scientific Large Language Models: A Survey on Biological & Chemical Domains.” ACM Computing Surveys 57, no. 6 (2025): 1–38. https://doi.org/10.1145/3715318.
+</details>
+
+- <a name="mamba">[MAMBA](https://github.com/state-spaces/mamba)</a> original paper. Selective state space models (SSMs), integrated into a simple architecture without attention or MLP blocks. Performance improves with longer sequence length, up to a million tokens. Detailed theory. Compared with H3, Gated MLP architectures. Outperforms other models on language tasks, DNA modeling, audio modeling and generation, fast. <details>
+  <summary>Paper</summary>
+  Gu, Albert, and Tri Dao. “Mamba: Linear-Time Sequence Modeling with Selective State Spaces.” In First Annual Conference on Language Modeling (COLM 2024), 469–500. 2024. https://doi.org/10.52202/087200-0020.
+</details>
+
+- <a name="hyena">[Hyena](https://github.com/HazyResearch/safari)</a> original paper. Replaces attention with long convolutions and data-controlled gating. The Hyena operator definition as a recurrence of long convolution and multiplicative element-wise gating of the (projected) input, Figure 1.1. Excels on long sequences (8192 tokens), compared with FlashAttention. Theory, prior work on state-space models. <details>
+  <summary>Paper</summary>
+  Poli, Michael, Stefano Massaroli, Eric Nguyen, et al. “Hyena Hierarchy: Towards Larger Convolutional Language Models.” In Proceedings of the 40th International Conference on Machine Learning, 202:28043–78. PMLR, 2023. https://proceedings.mlr.press/v202/poli23a.html.
+</details>
+
+- Ten quick tips: 1. Use appropriate method; 2. Establish baseline; 3. Train reproducibly; 4. Know your data; 5. Select sensible architecture; 6. Optimize hyperparameters; 7. Mitigate overfitting; 8. Maximize interpretability; 9. Avoid over-interpretation; 10. Prioritize research ethics. Summary in Figure 1. References. [Latest version](https://benjamin-lee.github.io/deep-rules/). <details>
+  <summary>Paper</summary>
+  Lee, Benjamin D., Anthony Gitter, Casey S. Greene, et al. “Ten Quick Tips for Deep Learning in Biology.” PLOS Computational Biology 18, no. 3 (2022): e1009803. https://doi.org/10.1371/journal.pcbi.1009803.
+</details>
+
+- <a name="deeplift">[DeepLIFT](https://github.com/kundajelab/deeplift)</a> (Deep Learning Important FeaTures) - selecting important input features by decomposing the output prediction by backpropagating the contributions of all neurons in the network to every feature of the input. Multipliers quantify the contribution of delta x to delta t divided by delta t and conform with the chain rule. Separate positive and negative multipliers/contributions. Rescale rule to deal with nonlinearities and saturations. RevealCancel rule. Previous methods include perturbation, backpropagation (saliency maps, guided backpropagation, integrated gradients), Grad-CAM, and Guided CAM. Explains the difference in output from a reference output in terms of the difference of the input from a reference input. Connection to Shapley values. Examples include performance in digit classification and DNA motif analysis. [Slides](https://docs.google.com/file/d/0B15F_QN41VQXSXRFMzgtS01UOU0/edit?filetype=mspresentation&resourcekey=0-4orZ6gxh1_bYx7pGzgn4gA). [Video tutorial](https://youtube.com/playlist?list=PLJLjQOkqSRTP3cLB2cOOi_bQFw6KPGKML&si=mZTBAs5TI30uqabl). <details>
+  <summary>Paper</summary>
+  Shrikumar, Avanti, Peyton Greenside, and Anshul Kundaje. “Learning Important Features through Propagating Activation Differences.” In <i>Proceedings of the 34th International Conference on Machine Learning</i>, edited by Doina Precup and Yee Whye Teh, 70:3145–3153. Proceedings of Machine Learning Research. PMLR, 2017. <a href="https://proceedings.mlr.press/v70/shrikumar17a.html">https://proceedings.mlr.press/v70/shrikumar17a.html</a>.
+</details>
+
+- Gradient descent optimization algorithm review. Definitions, intuitive progression of algorithm improvements. Gradient descent variants: Batch, Stochastic, Mini-batch. Gradient descent algorithms: Momentum, Nesterov accelerated gradient, Adagrad, Adadelta, RMSprop, Adam, AdaMax, Nadam. Visualization. Parallel implementations. <details>
+  <summary>Paper</summary>
+  <a href="https://ruder.io/">Ruder, Sebastian</a>. “An Overview of Gradient Descent Optimization Algorithms.” arXiv:1609.04747. Preprint, arXiv, June 15, 2017. https://doi.org/10.48550/arXiv.1609.04747.
+</details>
+
+- Denoising autoencoder paper, statistical formulations. [PDF](https://www.cs.toronto.edu/~larocheh/publications/icml-2008-denoising-autoencoders.pdf). <details>
+  <summary>Paper</summary>
+  Vincent, Pascal, Hugo Larochelle, Yoshua Bengio, and Pierre-Antoine Manzagol. “Extracting and Composing Robust Features with Denoising Autoencoders.” In Proceedings of the 25th International Conference on Machine Learning, 1096–1103. ACM, 2008. https://doi.org/10.1145/1390156.1390294.
 </details>
 
 - [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) - a collection of simple PyTorch implementations of neural networks and related algorithms, with explanations. Jupyter notebooks. [Website](https://nn.labml.ai/) rendering 
@@ -371,25 +426,17 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [DeepMind Research](https://github.com/deepmind/deepmind-research) - implementations and illustrative code to accompany DeepMind publications. Jupyter notebooks and data, list of projects
 
-- Lee, Benjamin D, Anthony Gitter, Casey S Greene, Sebastian Raschka, Finlay Maguire, Alexander J Titus, Michael D Kessler, et al. “[Ten Quick Tips for Deep Learning in Biology](https://arxiv.org/abs/2105.14372).” ArXiv 29 May 2021 - 1. Use appropriate method; 2. Establish baseline; 3. Train reproducibly; 4. Know your data; 5. Select sensible architecture; 6. Optimize hyperparameters; 7. Mitigate overfitting; 8. Maximize interpretability; 9. Avoid over-interpretation; 10. Prioritize research ethics. Summary in Figure 1. References. [Latest version](https://benjamin-lee.github.io/deep-rules/)
-
-- [Sebastian Ruder](https://ruder.io/), “[An Overview of Gradient Descent Optimization Algorithms](http://arxiv.org/abs/1609.04747).” June 15, 2017 - Gradient descent optimization algorithm review, by . Definitions, intuitive progression of algorithm improvements. Gradient descent variants: Batch, Stochastic, Mini-batch. Gradient descent algorithme: Momentum, Nesterov accelerated gradient, Adagrad, Adadelta, RMSprop, Adam, AdaMax, Nadam. Visualizattion. Parallel implementations. 
-
 - [eugeneyan/applied-ml](https://github.com/eugeneyan/applied-ml) - Papers & tech blogs by companies sharing their work on data science & machine learning in production.
 
 - [2020: A Year Full of Amazing AI papers- A Review](https://github.com/louisfb01/Best_AI_paper_2020) - A curated list of the latest breakthroughs in AI by release date with a clear video explanation, link to a more in-depth article, and code
 
 - [awesome-deepbio](https://github.com/gokceneraslan/awesome-deepbio) - A curated list of awesome deep learning publications in the field of computational biology
 
-- [Deep Learning Papers Reading Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) - Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!
+- [Deep Learning Papers Reading Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) - Deep Learning papers reading roadmap for anyone who is eager to learn this amazing tech!
 
 - [Papers with code](https://paperswithcode.com) - Systematic collection of machine- and deep learning papers with code, [State-of-the-art](https://paperswithcode.com/sota), [Methods](https://paperswithcode.com/methods), [Datasets](https://paperswithcode.com/datasets)
 
-- [Deep_learning_examples](https://github.com/lykaust15/Deep_learning_examples) - Examples of using deep learning in Bioinformatics. [Deep Learning in Bioinformatics](https://doi.org/10.1093/bib/bbw068)
-
 - [deep_learning_papers](https://github.com/pimentel/deep_learning_papers) - A place to collect papers that are related to deep learning and computational biology, by Harold Pimentel
-
-- [Deep-Learning-Papers-Reading-Roadmap](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap) - Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!
 
 - [deeplearning-biology](https://github.com/hussius/deeplearning-biology) - A list of papers on deep learning implementations in biology
 
@@ -397,171 +444,197 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Key Papers in Deep Reinforcement Learning](https://spinningup.openai.com/en/latest/spinningup/keypapers.html),  [Twitter](https://twitter.com/strnr/status/1110172093155627008?s=03)
 
-- [LeCun, Bengio, and Hinton, “Deep Learning.”](https://www.nature.com/articles/nature14539) - Classical deep learning review. Areas of application, historical development, principles of supervised learning, stochastic gradient descent (Figure 1 - illustration of forward and backpropagation, with equations), convolutional neural networks for image recognition and in other areas, language processing, recurrent neural networks, LSTMs
-
-- [Vincent et al., “Extracting and Composing Robust Features with Denoising Autoencoders.”](https://www.cs.toronto.edu/~larocheh/publications/icml-2008-denoising-autoencoders.pdf) - Denoising autoencoder paper, statistical formulations
-
-- [Schmidhuber, “Deep Learning in Neural Networks.”](https://www.sciencedirect.com/science/article/abs/pii/S0893608014002135) - Deep overview of deep learning history. Year-by-year description of types of DL, approaches, algorithmic (backpropagation) improvements, problems, and solutions
-
-- [Scientific-LLM-Survey](https://github.com/HICAI-ZJU/Scientific-LLM-Survey) - Scientific Large Language Models: A Survey on Biological & Chemical Domains
-
-- [TextGrad](https://github.com/zou-group/textgrad) - text (prompt) optimization by backpropagating LLM-generated feedback. Each AI system is transformed into a computational graph where components exchange text, code, and images through complex (not necessarily differentiable) functions. TextGrad generates feedback in the form of text to guide the modifications of unstructured variables in a system - textual gradient descent analogy. Tested on LeetCode Hard, Google-proof Question Answering (GPQA), Massive Multitask Language Understanding (MMLU), MathVista, ScienceQA, GSM8k datasets. Outperforms Reflexion, OPRO, DSPy. <details>
-  <summary>Paper</summary>
-  Yuksekgonul, Mert, Federico Bianchi, Joseph Boen, Sheng Liu, Pan Lu, Zhi Huang, Carlos Guestrin, and James Zou. “Optimizing Generative AI by Backpropagating Language Model Feedback.” Nature 639, no. 8055 (March 20, 2025): 609–16. https://doi.org/10.1038/s41586-025-08661-4.
-</details>
-
 ### DL Genomics
 
-
-- [CARBON](https://huggingface.co/collections/HuggingFaceBio/carbon) - generative DNA language model, decoder only, non-overlapping 6-mer  (empirical choice) tokenization, 3B and 8B parameters (393kbp and 786kbp windows). Differences from standard LLM approaches. Transformer architecture (Llama3 based) with normalization, positon embedding, grouped query attention (32 Query heads with 4 or 8 Key-Value groups), annotation-aware data curation to avoid low-complexity repetitive genome, cross-entropy and factorized nucleotide supervision objective function (probabilistic matching of 6-mer sequences), builds on GENERator-v2 ideas. [Training data](https://huggingface.co/datasets/HuggingFaceBio/carbon-pretraining-corpus) - GENERator (under 100kbp length, best performing) and OpenGenome2 (Evo2 data, transcript level, procaryotic). Evaluated on ClinVar coding and noncoding variants, BRCA2 mutagenesis, TrainGym Mendelian noncoding variants, sequence-level perturbation tasks. Genomic-NIAH (Needle In A Haystack) and RULER benchmark methodologies. CARBON-3B performs on par with Evo2-7B. [Carbon-A: Finding genes in known and unknown genomes. 1.2B parameter encoder with bidirectional attention, protein-coding regions.](https://huggingface.co/blog/HuggingFaceBio/carbon-annotator-genbank-genome-annotation) <details>
+- Review of genome Language Models (gLMs) using the transformer architecture. Intro about deep learning in genomics, references. DNA tokenization approaches (one-hot, k-mer (overlapping and not), byte-pair encoding). Masked Language Modeling (MLM), Autoregressive Language Modeling (ALM), State Space Models (SSM). The [Hyena](#hyena) layer and the [Mamba](#mamba) layer. Description of individual models: SATORI (self-attention-based model to detect regulatory element interactions), [Enformer](#enformer), Borzoi, C.Origami, [DNABERT](#dnabert) (-XL, -2), the Nucleotide transformer, GENA-LM, GPN, [HyenaDNA](#hyenadna), [Evo](#evo) (Striped Hyena), summarized in Table 1. Benchmarking datasets, the BEND benchmarking paper shows gLMs do not consistently outperform supervised baselines. Limitations - not accounting for long-range interactions, cell type specificity, high computing cost. Interpretability approaches - attention scores, attention flow, rollout, SHAP. Excellent supplementary texts describing the attention mechanisms, each model (SSM, Hyena), add-and-norm layers, skip connections, fully connected layers, encoder-decoder interplay. Supplementary Table S1 - an in-depth summary of all models. Supplementary figures - schematic representation. <details>
   <summary>Paper</summary>
-  Carbon: Decoding the Language of Life. Loubna Ben Allal, Qiuyi Li, Maurizio Fiusco, Lewis Tunstall, Kashif Rasul, Ed Beeching, Dana Aubakirova, Carlos Patiño, Thibaud Frere, Anton Lozhkov, Georgia Channing, Thomas Wolf, Diego di Bernardo, Leandro von Werra. bioRxiv 2026.05.22.727119; doi: https://doi.org/10.64898/2026.05.22.727119
+  Consens, Micaela E., Cameron Dufault, Michael Wainberg, Duncan Forster, Mehran Karimzadeh, Hani Goodarzi, Fabian J. Theis, Alan Moses, and Bo Wang. “Transformers and Genome Language Models.” Nature Machine Intelligence 7, no. 3 (March 13, 2025): 346–62. https://doi.org/10.1038/s42256-025-01007-9.
 </details>
 
-- [GENERator](https://github.com/GenerTeam/GENERator) - generative genomic foundation model (transformer decoder), context length 98k nucleotides, pretrained on 386bn nucleotides of eucaryotic DNA. 6-mer tokenization performs best. Tested on Variant Effect Prediction task (ClinVar), various genomics benchmark tasks. <details>
+- Deep learning in genomics review. Big data description, evolution of machine learning into deep learning with the help of GPUs. Supervised learning - Four major classes of neural networks (fully connected, convolutional, recurrent and graph convolutional). Two unsupervised learning techniques, autoencoders and generative adversarial networks (GANs). From basic logistic regression to each network architecture illustrated on figures, theory descriptions, examples of applications in genomics. Transfer learning, model zoos, interpretation/feature importance. <details>
+  <summary>Paper</summary>
+  Eraslan, Gökcen, Žiga Avsec, Julien Gagneur, and Fabian J. Theis. “Deep Learning: New Computational Modelling Techniques for Genomics.” Nature Reviews Genetics 20, no. 7 (2019): 389–403. https://doi.org/10.1038/s41576-019-0122-6.
+</details>
+
+- [Deep Review: Opportunities and obstacles for deep learning in biology and medicine](https://greenelab.github.io/deep-review/) - A collaboratively written review paper on deep learning, genomics, and precision medicine led by Casey Greene and many others <details>
+  <summary>Paper</summary>
+  Ching, Travers, Daniel S. Himmelstein, Brett K. Beaulieu-Jones, et al. “Opportunities and Obstacles for Deep Learning in Biology and Medicine.” Journal of The Royal Society Interface 15, no. 141 (2018): 20170387. https://doi.org/10.1098/rsif.2017.0387.
+</details>
+
+- <a name="dnahnet">**dnaHNet**</a> - the [HNet](#hnet) architecture specifically tuned for DNA end-to-end tokenizer-free modeling. Differentiable dynamic chunking mechanism, balancing compression with predictive accuracy. Outperforms StripedHyena2, [Evo2](#evo2). Evaluated on protein variant effects (MaveDB), gene essentiality (DEG), genomic structure interpretation (NCBI). Computationally efficient, scales well. <details>
+  <summary>Paper</summary>
+  Shah, Arnav, Junzhe Li, Parsa Idehpour, et al. “dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning.” In Proceedings of the 43rd International Conference on Machine Learning, 306:109582–600. PMLR, 2026. https://proceedings.mlr.press/v306/shah26b.html.
+</details>
+
+- <a name="carbon">[CARBON](https://huggingface.co/collections/HuggingFaceBio/carbon)</a> - generative DNA language model, decoder only, non-overlapping 6-mer (empirical choice) tokenization, 3B and 8B parameters (393kbp and 786kbp windows). Differences from standard LLM approaches. Transformer architecture (Llama3 based) with normalization, position embedding, grouped query attention (32 Query heads with 4 or 8 Key-Value groups), annotation-aware data curation to avoid low-complexity repetitive genome, cross-entropy and factorized nucleotide supervision objective function (probabilistic matching of 6-mer sequences), builds on [GENERator](#generator)-v2 ideas. [Training data](https://huggingface.co/datasets/HuggingFaceBio/carbon-pretraining-corpus) - GENERator (under 100kbp length, best performing) and OpenGenome2 (Evo2 data, transcript level, prokaryotic). Evaluated on ClinVar coding and noncoding variants, BRCA2 mutagenesis, TrainGym Mendelian noncoding variants, sequence-level perturbation tasks. Genomic-NIAH (Needle In A Haystack) and RULER benchmark methodologies. CARBON-3B performs on par with [Evo2](#evo2)-7B. [Carbon-A: Finding genes in known and unknown genomes. 1.2B parameter encoder with bidirectional attention, protein-coding regions.](https://huggingface.co/blog/HuggingFaceBio/carbon-annotator-genbank-genome-annotation) <details>
+  <summary>Paper</summary>
+  Ben Allal, Loubna, Qiuyi Li, Maurizio Fiusco, et al. “Carbon: Decoding the Language of Life.” Preprint, bioRxiv, May 25, 2026. https://doi.org/10.64898/2026.05.22.727119.
+</details>
+
+- <a name="evo2">[EVO 2](https://github.com/arcinstitute/evo2)</a> - generative model trained on 9 trillion DNA bases across all domains of life ([OpenGenome2](https://huggingface.co/datasets/arcinstitute/opengenome2) dataset with non-redundant nucleotide sequence data). StripedHyena 2 architecture, convolutional multi-hybrid architecture, operators arranged in a striped pattern. 1M token context window with single-nucleotide resolution. 7B and 40B parameter versions. Predicts the functional impact of genetic variation on protein, RNA, organismal fitness, regulatory motifs. Zero-shot performance better than other models (AlphaMissense, ESM-1b, GPN-MSA). Sparse autoencoders to interpret what the model learns. Inference mode to generate epigenomic structure. [EvoMech](https://arcinstitute.org/tools/evo/evo-mech-interp) - mechanistic interpretability visualizer, predicted features for various genomes. [Evo designer](https://arcinstitute.org/tools/evo/evo-designer) - DNA generation from nucleotides and specific prompts or score a sequence's entropy. Models on [Huggingface](https://huggingface.co/arcinstitute). <details>
+  <summary>Paper</summary>
+  Brixi, Garyk, Matthew G. Durrant, Jerome Ku, et al. “Genome Modelling and Design across All Domains of Life with Evo 2.” Nature 652, no. 8112 (2026): 1349–61. https://doi.org/10.1038/s41586-026-10176-5.
+</details>
+
+- <a name="generator">[GENERator](https://github.com/GenerTeam/GENERator)</a> - generative genomic foundation model (transformer decoder), context length 98k nucleotides, pretrained on 386bn nucleotides of eukaryotic DNA. 6-mer tokenization performs best. Tested on Variant Effect Prediction task (ClinVar), various genomics benchmark tasks. <details>
   <summary>Paper</summary>
   Wu, Wei, Qiuyi Li, Yuanyuan Zhang, et al. “GENERator: A Long-Context Generative Genomic Foundation Model.” arXiv:2502.07272. Preprint, arXiv, January 31, 2026. https://doi.org/10.48550/arXiv.2502.07272.
 </details>
 
-- [Biomni](https://biomni.stanford.edu/) - biomedical AI agent for research. 150 tools for  warious analyses, 59 databases, 105 software.  The environment component (E1) and the agent component (A1) to use the environment (built using [CodeAct](https://github.com/xingyaoww/code-act)). Benchmarked on Humanity's last exam (HLE), LAB-Bench, ourperforms 6 baselines (base LLM, coding agent, literature agent). Tested on 8 biomedical benchmarks (genetics, genomics, microbiology, pharmacology, clinical medicine), details of each. [GitHub](https://github.com/snap-stanford/biomni). <details>
-  <summary>Paper</summary>
-  Huang K, Zhang S, Wang H, Qu Y, Lu Y, Roohani Y, Li R, Qiu L, Li G, Zhang J, Yin D, Marwaha S, Carter JN, Zhou X, Wheeler M, Bernstein JA, Wang M, He P, Zhou J, Snyder M, Cong L, Regev A, Leskovec J. Biomni: A General-Purpose Biomedical AI Agent. bioRxiv [Preprint]. 2025 Jun 2:2025.05.30.656746. doi: 10.1101/2025.05.30.656746. PMID: 40501924; PMCID: PMC12157518.
-</details>
-
-- **dnaHNet** - the [HNet](#hnet) architecture specifically tuned for DNA end-to-end tokenizer-free modeling. Differentiable dynamic chunking mechanism, balancing compression with predictive accuracy. Outperforms StripedHyena2, Evo2. Evaluated on protein variant efects (MaveDB), Gene essentiality (DEG), Genomic structure interpretation (NCBI). Computationally efficient, scales well. <details>
-  <summary>Paper</summary>
-  Shah, Arnav, Junzhe Li, Parsa Idehpour, et al. “dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning.” Version 3. Preprint, arXiv, 2026. https://doi.org/10.48550/ARXIV.2602.10603.
-</details>
-
-- [VoxTell](https://github.com/MIC-DKFZ/VoxTell) - text-guided 3D image segmentation (CT, MRI, PET). nnU-Net framework, ResEncL encoder for vision, Qwen3-Embedding-4B encoder for text, cross-modal integration via a two-layer MLP. Repeated image-text integration through the decoding hierarchy. Loss function promoting this integration. Tested on 158 public datasets with over 62K volumetric scans (Appendix B). Outperforms TotalSegmentator, BioMedParse, Text3dSAM, SegVol, SAT on zero-shot segmentation performance and cross-modality and unseen concept generalization, Mask2Former and MaskFormed on ablation study. <details>
-  <summary>Paper</summary>
-  Rokuss, Maximilian, Moritz Langenberg, Yannick Kirchhoff, et al. “VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation.” Version 1. Preprint, arXiv, 2025. https://doi.org/10.48550/ARXIV.2511.11450.
-</details>
-
-- [EVO 2](https://github.com/arcinstitute/evo2) - generative model trained on 9.3 trillion DNA bases across all domains of life ([OpenGenome2](https://huggingface.co/datasets/arcinstitute/opengenome2) dataset with non-redundant nucleotide sequence data). StripedHyena 2 architecture, convolutional multi-hybrid architecture, operators arranged in a striped pattern. IM token context window with single-nucleotide resolution. 7B and 40B parameters versions. Predicts the functional impact of genetic variation on protein, RNA, organismal fitness, regulatory motifs. Zero-shot performance better than other models (AlphaMissense, ESM-1b, GPN-MSA). Sparse autoencoders to interpret what the model learns. Inference mode to generate epigenomic structure. [EvoMech](https://arcinstitute.org/tools/evo/evo-mech-interp) - mechanical interpretability visualizer, predicted features for various genomes. [Evo designer](https://arcinstitute.org/tools/evo/evo-designer) - DNA generation from nucleotides and specific prompts or score a sequence's entropy. Models on [Huggingface](https://huggingface.co/arcinstitute). <details>
-  <summary>Paper</summary>
-  Brixi, Garyk, Matthew G. Durrant, Jerome Ku, et al. “Genome Modeling and Design across All Domains of Life with Evo 2.” Preprint, Genomics, February 21, 2025. https://doi.org/10.1101/2025.02.18.638918.
-</details>
-
-- [AlphaGenome](https://deepmind.google.com/science/alphagenome/) - DNA deep learning model with 1Mb input to predict base-level genomic tracks (gene expression, transcription initiation, chromatin accessibility, histone modifications, TF binding, Hi-C contact maps, splice sites). 1Mb input partitioned into 131kb overlapping sequences, U-net-style design (encoder-transformer-decoder, rotary position embedding). Trained on ENCODE, GTEx, 4D Nucleome, FANTOM5. Outperforms nearly all models (Enformer, Borzoi, Pangolin, SpliceAI, DeltaSplice, others). Implemented using JAX and Haiku, pseudocode for main methods steps. [API](https://github.com/google-deepmind/alphagenome), [Google Deepmind blog](https://deepmind.google/discover/blog/alphagenome-ai-for-better-understanding-the-genome/). <details>
+- <a name="alphagenome">[AlphaGenome](https://deepmind.google.com/science/alphagenome/)</a> - DNA deep learning model with 1Mb input to predict base-level genomic tracks (gene expression, transcription initiation, chromatin accessibility, histone modifications, TF binding, Hi-C contact maps, splice sites). 1Mb input partitioned into 131kb overlapping sequences, U-net-style design (encoder-transformer-decoder, rotary position embedding). Trained on ENCODE, GTEx, 4D Nucleome, FANTOM5. Outperforms nearly all models ([Enformer](#enformer), Borzoi, Pangolin, SpliceAI, DeltaSplice, others). Implemented using JAX and Haiku, pseudocode for main methods steps. [API](https://github.com/google-deepmind/alphagenome), [Google DeepMind blog](https://deepmind.google/discover/blog/alphagenome-ai-for-better-understanding-the-genome/). <details>
   <summary>Paper</summary>
   Avsec, Žiga, Natasha Latysheva, Jun Cheng, et al. “Advancing Regulatory Variant Effect Prediction with AlphaGenome.” Nature 649, no. 8099 (2026): 1206–18. https://doi.org/10.1038/s41586-025-10014-0.
 </details>
 
-- [Chai-2](https://github.com/chaidiscovery/chai-lab) model for antibody development. Compared with AlphaProteo, RFDiffusion. Tested on IL7R, InsulinR, PD-L1, PDGFb, TNFa, experimental validation. Target-specific and cross-reactive proteins. <details>
-<summary>Paper</summary> 
-  Chai Discovery, Jacques Boitreaud, Jack Dent, Matthew McPartlon, Joshua Meier, Vinicius Reis, Alex Rogozhonikov, and Kevin Wu. “Chai-1: Decoding the Molecular Interactions of Life.” BioRxiv, 2024, 2024–10. https://doi.org/10.1101/2024.10.10.615955
+- <a name="chai-2">[Chai-2](https://www.chaidiscovery.com/news/introducing-chai-2)</a> - a model for antibody development. Compared with AlphaProteo, RFDiffusion. Tested on IL7R, InsulinR, PD-L1, PDGFb, TNFa, experimental validation. Target-specific and cross-reactive proteins. [GitHub](https://github.com/chaidiscovery/chai-lab) for the previous model, Chai-1. <details>
+  <summary>Paper</summary>
+  Chai Discovery Team, Jacques Boitreaud, Jack Dent, et al. “Zero-Shot Antibody Design in a 24-Well Plate.” Preprint, bioRxiv, July 6, 2025. https://doi.org/10.1101/2025.07.05.663018.
 </details>
 
-- [Evo](https://github.com/evo-design/evo) - foundational model for sequence prediction (mutational effect, activity of regulatory DNA, gene essentiality) and generation (CRISPR-Cas complexes, transposons). Striped Hyena-based architecture using 29 Hyena layers, 3 rotary position embedding, over 131K single-nucleotide token window. Pretrained on the OpenGenome dataset with more than 80K bacterial and archaeal genomes, millions of phage and plasmid sequences, viruses excluded. Compared Transformer, Mamba, Hyena, StripedHyena architectures. <details>
+- Foundation models in bioinformatics, language, vision, graph, multimodal. Specific models, tools, briefly described, organized in categories (Figures, tables). Genes, proteomics, drug discovery, cell clustering, multi-omics integration. <details>
   <summary>Paper</summary>
-  Nguyen, Eric, Michael Poli, Matthew G Durrant, Brian Kang, Dhruva Katrekar, David B Li, Liam J Bartie, et al. “Sequence Modeling and Design from Molecular to Genome Scale with Evo,” 2024. https://www.science.org/doi/10.1126/science.ado9336
+  Guo, Fei, Renchu Guan, Yaohang Li, et al. “Foundation Models in Bioinformatics.” National Science Review 12, no. 4 (2025): nwaf028. https://doi.org/10.1093/nsr/nwaf028.
 </details>
 
-- Review or genome Language Models (gLMs) using the transformer architecture. Intro about deep learning in genomics, references. DNA tokenization approaches (one-hot, k-mer (overlapping and not), byte-pair encoding). Masked Language Modeling (MLM), Autoregressive Language Modeling (ALM), State Space Models (SSM). The Hyena layer and the Mamba layer. Description of individual models: SATORI (self-attention-based model to detect regulatory element interactions), Enformer, Borzoi, C.Origami, DNABERT (-XL, -2), the Nucleotide transformer, GENA-LM, GPN, HyenaDNA, Evo (Striped Hyena), summarized in Table 1. Benchmarking datasets, the BEND benchmarking paper shows gLMs do not consistently outperform supervised baselines. Limitations - not accounting for long-range interactions, cell type specificity, high computing cost. Interpretability approaches - attention scores, attention flow, rollout, SHAP. Excellent supplementary texts describing the attention mechanisms, each model (SSM, Hyena), add-and-norm layers, skip connections, fully connected layers, encoder-decoder interplay. Supplementary Table S1 - an in-depth summary of all models. Supplementary figures - schematic representation. <details>
+- <a name="evo">[Evo](https://github.com/evo-design/evo)</a> - foundational model for sequence prediction (mutational effect, activity of regulatory DNA, gene essentiality) and generation (CRISPR-Cas complexes, transposons). Striped Hyena-based architecture using 29 Hyena layers, 3 rotary position embedding, over 131K single-nucleotide token window. Pretrained on the OpenGenome dataset with more than 80K bacterial and archaeal genomes, millions of phage and plasmid sequences, viruses excluded. Compared Transformer, [Mamba](#mamba), [Hyena](#hyena), StripedHyena architectures. <details>
   <summary>Paper</summary>
-  Consens, Micaela E., Cameron Dufault, Michael Wainberg, Duncan Forster, Mehran Karimzadeh, Hani Goodarzi, Fabian J. Theis, Alan Moses, and Bo Wang. “Transformers and Genome Language Models.” Nature Machine Intelligence 7, no. 3 (March 13, 2025): 346–62. https://doi.org/10.1038/s42256-025-01007-9.
+  Nguyen, Eric, Michael Poli, Matthew G. Durrant, et al. “Sequence Modeling and Design from Molecular to Genome Scale with Evo.” Science 386, no. 6723 (2024): eado9336. https://doi.org/10.1126/science.ado9336.
+</details>
+
+- <a name="sequoia">[SEQUOIA](https://sequoia.stanford.edu/)</a> - a linearized transformer model for gene expression prediction from pathology slides. Uses UNI (foundational model for slides), compared with ResNet50. Compared with tRNAsformer, HE2RNA. Trained on 7584 tumor samples across 16 cancer types (TCGA), validated on independent cohorts (CPTAC, Tempus). BRCA shows best performance, the model predicts the risk of breast cancer recurrence. About 15K out of 20K genes can be predicted, well-known signature genes are predicted best. Detected 272 genes significantly associated with recurrence. Predicts spatially-specific gene expression. Python, [GitHub](https://github.com/gevaertlab/sequoia-pub). <details>
+  <summary>Paper</summary>
+  Pizurica, Marija, Yuanning Zheng, Francisco Carrillo-Perez, et al. “Digital Profiling of Gene Expression from Histology Images with Linearized Attention.” Nature Communications 15, no. 1 (2024): 9886. https://doi.org/10.1038/s41467-024-54182-5.
+</details>
+
+- <a name="hyenadna">[HyenaDNA](https://github.com/HazyResearch/hyena-dna)</a> - a genomic foundation model with context lengths of up to 1M tokens at the single nucleotide-level. A [Hyena](#hyena) operator (long convolutions and element-wise gate layers). Pretrained on the human reference genome to predict next token, masked tokens. Scales sub-quadratically. Tested on GenomicBenchmarks dataset (classification, prediction), compared with [DNABERT](#dnabert), Nucleotide Transformer. <details>
+  <summary>Paper</summary>
+  Nguyen, Eric, Michael Poli, Marjan Faizi, et al. “HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution.” In Advances in Neural Information Processing Systems 36, 43177–201. Curran Associates, 2023. https://doi.org/10.52202/075280-1872.
+</details>
+
+- Deep learning for genomics. Network architectures - CNN, RNN, autoencoders, hybrid architectures, transformer-based LLMs. Model interpretation - saliency maps, attention scores. Transfer, multitask, multi-view learning. Applications - prediction of gene expression, promoters, enhancers, splicing, DNA and RNA binding sites, mutation effect, subcellular locations. Proteins, structural classification, prediction, secondary, tertiary structure. <details>
+  <summary>Paper</summary>
+  Yue, Tianwei, Yuanxin Wang, Longxiang Zhang, et al. “Deep Learning for Genomics: From Early Neural Nets to Modern Large Language Models.” International Journal of Molecular Sciences 24, no. 21 (2023): 15858. https://doi.org/10.3390/ijms242115858.
+</details>
+
+- Introduction to machine/deep learning, focusing on biology applications. General terms, supervised/unsupervised learning, loss function, parameters and hyperparameters, training/validation/testing, overfitting, bias-variance tradeoff, Classification, regression, clustering, dimensionality reduction, neural networks (CNN, LSTM/RNN/transformers, autoencoders), network training, data leakage. Evaluation of machine learning reports. References on each topic. <details>
+  <summary>Paper</summary>
+  Greener, Joe G., Shaun M. Kandathil, Lewis Moffat, and David T. Jones. “A Guide to Machine Learning for Biologists.” Nature Reviews Molecular Cell Biology 23, no. 1 (2022): 40–55. https://doi.org/10.1038/s41580-021-00407-0.
+</details>
+
+- <a name="enformer">[Enformer](https://github.com/deepmind/deepmind-research/tree/master/enformer)</a> - a deep learning model (transformers) to predict epigenetic and gene expression profiles (128bp resolution) from human and mouse cell types using only the DNA sequence as input, incorporating information from up to 100 kb on either side of the target locus (200kb of input DNA sequence). Transformers, allow to increase the receptive field up to 100kb, in contrast to 20kb for Basenji2 or ExPecto. Significant increase in performance. Predictions using CAGE data. Improves variant effect prediction on eQTL data. Excellent transformer description. <details>
+  <summary>Paper</summary>
+  Avsec, Žiga, Vikram Agarwal, Daniel Visentin, et al. “Effective Gene Expression Prediction from Sequence by Integrating Long-Range Interactions.” Nature Methods 18, no. 10 (2021): 1196–1203. https://doi.org/10.1038/s41592-021-01252-x.
+</details>
+
+- <a name="dnabert">[DNABERT](https://github.com/jerryji1993/DNABERT)</a> - pre-trained Bidirectional Encoder Representation from Transformers ([BERT](#bert)) model for DNA sequence, captures contextual information, 512bp window. Input - overlapping k-mer tokens (6-mer perform best). Architecture details (12 transformer encoder layers, learning rate increased then decreased, 120 epochs sufficient), comparison with RNN, CNN, Transformers. Outperforms DeePromoter, PromID, FPROM, FirstEF promoter prediction methods, DeepBind, DeepSEA, Basset, DeepSite, DanQ, DESSO on TFBS prediction. Pretrained on 10-510-long sequences, to predict missing nucleotides. Fine-tuned for promoter region prediction, transcription factor binding sites, splicing sites, genetic variants. Visualization of learned attention patterns. [CLS] classification token at the beginning of sequence, [SEP] at the end. Visualization of attention scores. [Supplementary material](https://doi.org/10.1093/bioinformatics/btab083) contains detailed description of the model's architecture, input data, training, evaluation, various case scenarios, visualization. [Bringing BERT to the field](https://towardsdatascience.com/bringing-bert-to-the-field-how-to-predict-gene-expression-from-corn-dna-9287af91fcf8) blog post contains more details and links to transformer resources. <details>
+  <summary>Paper</summary>
+  Ji, Yanrong, Zhihan Zhou, Han Liu, and Ramana V. Davuluri. “DNABERT: Pre-Trained Bidirectional Encoder Representations from Transformers Model for DNA-Language in Genome.” Bioinformatics 37, no. 15 (2021): 2112–20. https://doi.org/10.1093/bioinformatics/btab083.
+</details>
+
+- <a name="janggu">[Janggu](https://github.com/BIMSBbioinfo/janggu)</a> - deep learning interface to genomic data (FASTA, BAM, BigWig, BED, GFF). NumPy-like Bioseq and Cover objects accessible by [Keras](#keras). Includes model evaluation and interpretation features. [Pypi](https://pypi.org/project/janggu/), [Docs](https://janggu.readthedocs.io/en/latest/) <details>
+  <summary>Paper</summary>
+  Kopp, Wolfgang, Remo Monti, Annalaura Tamburrini, Uwe Ohler, and Altuna Akalin. “Deep Learning for Genomics Using Janggu.” Nature Communications 11, no. 1 (2020): 3488. https://doi.org/10.1038/s41467-020-17155-y.
+</details>
+
+- Drug response prediction from gene expression data. Deep Neural Network (DNN, H2O.ai framework) compared with Elastic Net, Random Forest. Trained on highly variable (by MAD) gene expression in 1001 cell lines and 251 drugs pharmacogenomic dataset (GDSC, CCLP) to predict IC50. Hyper-parameter optimization using 5-fold cross-validation and minimizing Mean Square Error. Batch correction between the datasets. Tested on unseen patient cohorts (OCCAMS, MD Anderson, TCGA, Multiple Myeloma Consortium) to predict IC50 and test low, medium, high IC50 groups for survival differences. [RDS files data](https://genome.med.nyu.edu/public/tsirigoslab/deep-drug-response/), [R code](https://genome.med.nyu.edu/public/tsirigoslab/deep-drug-response/). <details>
+  <summary>Paper</summary>
+  Sakellaropoulos, Theodore, Konstantinos Vougas, Sonali Narang, et al. “A Deep Learning Framework for Predicting Response to Therapy in Cancer.” Cell Reports 29, no. 11 (2019): 3367–73.e4. https://doi.org/10.1016/j.celrep.2019.11.017.
+</details>
+
+- <a name="maui">[maui](https://github.com/bimsbbioinfo/maui)</a> - Multi-omics Autoencoder Integration. Latent factors from different data types (stacked variational autoencoders), and their clustering, testing for association with survival. Tested vs. latent factors extracted using Multifactor Analysis (MFA) and iCluster+, on TCGA colorectal cancer RNA-seq, SNPs, CNVs. <details>
+  <summary>Paper</summary>
+  Ronen, Jonathan, Sikander Hayat, and Altuna Akalin. “Evaluation of Colorectal Cancer Subtypes and Cell Lines Using Deep Learning.” Life Science Alliance 2, no. 6 (2019): e201900517. https://doi.org/10.26508/lsa.201900517.
+</details>
+
+- [Deep_learning_examples](https://github.com/lykaust15/Deep_learning_examples) - Examples of using deep learning in Bioinformatics. <details>
+  <summary>Paper</summary>
+  Li, Yu, Chao Huang, Lizhong Ding, Zhongxiao Li, Yijie Pan, and Xin Gao. “Deep Learning in Bioinformatics: Introduction, Application, and Perspective in the Big Data Era.” Methods 166 (August 2019): 4–21. https://doi.org/10.1016/j.ymeth.2019.04.008.
+</details>
+
+- Deep learning for predicting phenotypes from genomics data. Deep learning basics, definitions. <details>
+  <summary>Paper</summary>
+  Pérez-Enciso, Miguel, and Laura M. Zingaretti. “A Guide on Deep Learning for Complex Trait Genomic Prediction.” Genes 10, no. 7 (2019): 553. https://doi.org/10.3390/genes10070553.
+</details>
+
+- Deep learning in genomics overview (feed-forward, convolutional, recurrent) and a Python tutorial on detecting DNA motifs. Box 1 and 2 - concepts and definitions. Box 3 and [Table 1](https://www.nature.com/articles/s41588-018-0295-5/tables/1) - online resources (cloud platforms, GPU services, software libraries, educational resources, more). [GitHub repo](https://github.com/abidlabs/deep-learning-genomics-primer) and [Colab notebook](https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr) with an interactive tutorial to build a convolutional neural network to discover DNA-binding motifs. <details>
+  <summary>Paper</summary>
+  Zou, James, Mikael Huss, Abubakar Abid, Pejman Mohammadi, Ali Torkamani, and Amalio Telenti. “A Primer on Deep Learning in Genomics.” Nature Genetics 51, no. 1 (2019): 12–18. https://doi.org/10.1038/s41588-018-0295-5.
+</details>
+
+- Deep neural networks in bioinformatics. Overview of deep learning development, programming libraries, basic structure of neural networks, convolutional NNs, recurrent NNs. Table 4 - Omics applications, biomedical imaging, biomedical signal processing. References.. <details>
+  <summary>Paper</summary>
+  Min, Seonwoo, Byunghan Lee, and Sungroh Yoon. “Deep Learning in Bioinformatics.” Briefings in Bioinformatics 18, no. 5 (2017): 851–69. https://doi.org/10.1093/bib/bbw068.
+</details>
+
+- Review on machine learning, (epi)genomics examples. Supervised vs. unsupervised learning. Deep neural networks. Box 1 - network basics. Box 2 - convolutional NN. TOOLS: Caffe, Theano, Torch7, TensorFlow. Data preparation, model training and optimization. <details>
+  <summary>Paper</summary>
+  Angermueller, Christof, Tanel Pärnamaa, Leopold Parts, and Oliver Stegle. “Deep Learning for Computational Biology.” Molecular Systems Biology 12, no. 7 (2016): 878. https://doi.org/10.15252/msb.20156651.
 </details>
 
 - [genomicsnotebook](https://github.com/microsoft/genomicsnotebook) - Genomics Data Analysis with Jupyter Notebooks on Azure.
 
 - [LLM-for-genomics-training](https://github.com/raphaelmourad/LLM-for-genomics-training) - Tutorial on large language models for genomics
 
-- [Machine Learning for Genomics](https://github.com/ML4GLand) - ML4GLand is a community for that develops and maintains tools (primarily in Python) for genomics sequence based machine learning.
-
-- [SEQUOIA](https://sequoia.stanford.edu/) - a linearized transformer model for gene expression prediction from pathology slides. Uses UNI (foundational model for slides), compared with ResNet50. Compared with tRNAsformer, HE2RNA. Trained on 7584 tumor samples across 16 cancer types (TCGA), validated on independent cohorts (CPTAC, Tempus). BRCA shows best performance, the model predicts the risk of breast cancer recurrence. About 15K out of 20K genes can be predicted, well-known signature genes are predicted best. Detected 272 genes significantly associated with recurrence. Predicts spatially-specific gene expression. Python, [GitHub](https://github.com/gevaertlab/sequoia-pub). <details>
-  <summary>Paper</summary>
-  Pizurica, Marija. “Digital Profiling of Gene Expression from Histology Images with Linearized Attention.” Nature Communications, 2024.
-</details>
-
-- [MAMBA](https://github.com/state-spaces/mamba) original paper. Selective state space models (SSMs), integrated into a simple architecture without attention or MLP blocks. Performance improves with longer sequence length, up to million tokens. Detailed theory. Compared with H3, Gated MLP architectures. Outperforms other models on language tasks, DNA modeling, audio modeling and generation, fast. <details>
-  <summary>Paper</summary>
-  Gu, Albert, and Tri Dao. “Mamba: Linear-Time Sequence Modeling with Selective State Spaces.” arXiv, May 31, 2024. https://doi.org/10.48550/arXiv.2312.00752.
-</details>
-
-- [HyenaDNA](https://github.com/HazyResearch/hyena-dna) - a genomic foundation model with context lengths of up to 1M tokens at the single nucleotide-level. A Hyena operator (long convolutions and element-wise gate layers). Pretrained on the human reference genome to predict next token, masked tokens. Scales sub-quadratically. Tested on GenomicBenchmarks dataset (classification, prediction), compared with DNABERT, Nucleotide Transformer. <details>
-  <summary>Paper</summary>
-  Nguyen, Eric, Michael Poli, Marjan Faizi, Armin W Thomas, Callum Birch Sykes, Michael Wornow, Aman Patel, et al. “HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution,” https://arxiv.org/abs/2306.15794
-</details>
-
-- [Hyena](https://github.com/HazyResearch/safari) original paper. Replaces attention with long convolutions and data-controlled gating. The Hyena operator definition as a recurrence of long convolution and multiplicative element-wise gating of the (projected) input, Figure 1.1. Excels on long sequences (8192 tokens), compared with FlashAttention. Theory, prior work on state-space models. <details>
-  <summary>Paper</summary>
-  Poli, Michael, Stefano Massaroli, Eric Nguyen, Daniel Y. Fu, Tri Dao, Stephen Baccus, Yoshua Bengio, Stefano Ermon, and Christopher Ré. “Hyena Hierarchy: Towards Larger Convolutional Language Models.” arXiv, April 19, 2023. https://doi.org/10.48550/arXiv.2302.10866.
-</details>
-
-- Avsec, Žiga, Vikram Agarwal, Daniel Visentin, Joseph R. Ledsam, Agnieszka Grabska-Barwinska, Kyle R. Taylor, Yannis Assael, John Jumper, Pushmeet Kohli, and David R. Kelley. “[Effective Gene Expression Prediction from Sequence by Integrating Long-Range Interactions](https://doi.org/10.1038/s41592-021-01252-x).” Nature Methods, (October 2021) - [Enformer](https://github.com/deepmind/deepmind-research/tree/master/enformer) - a deep learning model (transformers) to predict epigenetic and gene expression profiles (128bp resolution) from human and mouse cell types using only the DNA sequence as input, incorporating information from up to 100 kb on either side of the target locus (200kb of input DNA sequence). Transformers, allow to increase the receptive field up to 100kb, in contrast to 20kb for Basenji2 or ExPecto. Significant increase in performance. Predictions using CAGE data. Improves variant effect prediction on eQTL data. Excellent transformer description.
-
-- Foundation models in bioinformatics, language, vision, graph, multimodel. Specific models, tools, briefly described, organized in categories (Figures, tables). Genes, proteomics, drug discovery, cell clustering, multi-omics integration. <details>
-  <summary>Paper</summary>
-  Guo, Fei, Renchu Guan, Yaohang Li, et al. “Foundation Models in Bioinformatics.” National Science Review 12, no. 4 (2025): nwaf028. https://doi.org/10.1093/nsr/nwaf028.
-</details>
-
-- Deep learning for genomics. Network architectures - CNN, RNN, autoencoders, hybrid architectures, transformer-based LLMs. Model interpretation - saliency maps, attention scores. Transfer, multitask, multi-view learning. Applications - prediction of gene expression, promoters, enhancers, splicing, DNA and RNA binding sites, mutation effect, subcellular locations. Proteins, structural classification, prediction, secondary, tertiary structure. <details>
-  <summary>Paper</summary>
-  Yue, Tianwei, Yuanxin Wang, Longxiang Zhang, et al. “Deep Learning for Genomics: A Concise Overview.” arXiv:1802.00810. Preprint, arXiv, October 4, 2023. https://doi.org/10.48550/arXiv.1802.00810.
-</details>
-
-- Greener, Joe G., Shaun M. Kandathil, Lewis Moffat, and David T. Jones. “[A Guide to Machine Learning for Biologists](https://doi.org/10.1038/s41580-021-00407-0).” Nature Reviews Molecular Cell Biology, September 13, 2021. - Introduction to machine/deep learning, focusing on biology applications. General terms, supervised/unsupervised learning, loss function, parameters and hyperparameters, training/validation/testing, overfitting, bias-variance tradeoff, Classification, regression, clustering, dimensionality reduction, neural networks (CNN, LSTM/RNN/transformers, autoencoders), network training, data leakage. Evaluation of machine learning reports. References on each topic.
-
-- [Deep Review: Opportunities and obstacles for deep learning in biology and medicine](https://greenelab.github.io/deep-review/) - A collaboratively written review paper on deep learning, genomics, and precision medicine led by Casey Greene and many others
-
-- [Deep Learning Genomics Primer](https://github.com/abidlabs/deep-learning-genomics-primer) - This tutorial is a supplement to the manuscript, [A Primer on Deep Learning in Genomics](https://www.nature.com/articles/s41588-018-0295-5) (Nature Genetics, 2018) by James Zou, Mikael Huss, Abubakar Abid, Pejman Mohammadi, Ali Torkamani & Amalio Telentil. Box 1 and 2 - concepts and definitions. Box 3 - online resources (cloud platforms, GPU services, software libraries, educational resources, more). Python tutorial on detecting DNA motifs.
-
-- [Eraslan et al., “Deep Learning.”](https://www.nature.com/articles/s41576-019-0122-6) - Deep learning in genomics review. Big data description, evolution of machine learning into deep learning with the help of GPUs. Supervised learning - Four major classes of neural networks (fully connected, convolutional, recurrent and graph convolutional). Two unsupervised learning techniques, autoencoders and generative adversarial networks (GANs). From basic logistic regression to each network architecture illustrated on figures, theory descriptions, examples of applications in genomics. Transfer learning, model zoos, interpretation/feature importance.
-
-- [Angermueller et al., “Deep Learning for Computational Biology.”](https://doi.org/10.15252/msb.20156651) - Review on machine learning, (epi)genomics examples. Supervised vs. unsupervised learning. Deep neural networks. Box 1 - network basics. Box 2 - convolutional NN. TOOLS: Caffe, Theano, Torch7, TensorFlow. Data preparation, model training and optimization
-
-- [Min, Lee, and Yoon, “Deep Learning in Bioinformatics.”](https://academic.oup.com/bib/article/18/5/851/2562808) - Deep neural networks in bioinformatics. Overview of deep learning development, programming libraries, basic structure of neural networks, convolutional NNs, recurrent NNs. Table 4 - Omics applications, biomedical imaging, biomedical signal processing. References. [Code examples (Jupyter notebooks) of eight bioinformatics deep learning applications](https://github.com/lykaust15/Deep_learning_examples)
-
-- [Zou et al., “A Primer on Deep Learning in Genomics.”](https://www.nature.com/articles/s41588-018-0295-5) - Deep learning in genomics overview (feed-forward, convolutional, recurrent) and a Python tutorial on detecting DNA motifs. Box 1 and 2 - concepts and definitions. Box 3 - online resources (cloud platforms, GPU services, software libraries, educational resources, more). [GitHub repo](https://github.com/abidlabs/deep-learning-genomics-primer) and [Colab notebook](https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr) with Interactive tutorial to build a convolutional neural network to discover DNA-binding motifs
-
-- [Pérez-Enciso, and Zingaretti. “A Guide for Using Deep Learning for Complex Trait Genomic Prediction.” Genes, 2019](https://doi.org/10.3390/genes10070553) - Deep learning for predicting phenotypes from genomics data. Deep learning basics, definitions
-
-- [Sakellaropoulos, Theodore, Konstantinos Vougas, Sonali Narang, Filippos Koinis, Athanassios Kotsinas, Alexander Polyzos, Tyler J. Moss, et al. “A Deep Learning Framework for Predicting Response to Therapy in Cancer.” Cell Reports, December 2019](https://doi.org/10.1016/j.celrep.2019.11.017) - Drug response prediction from gene expression data. Deep Neural Network (DNN, H2O.ai framework) compared with Elastic Net, Random Forest. Trained on highly variable (by MAD) gene expression in 1001 cell lines and 251 drugs pharmacogenomic dataset (GDSC. CCLP) to predict IC50. Hyper-parameter optimization using 5-fold cross-validation and minimizing Mean Square Error. Batch correction between the datasets Tested on unseen patient cohorts (OCCAMS, MD Anderson, TCGA, Multiple Myeloma Consortium) to predict IC50 and test low, medium, high IC50 groups for survival differences. [RDS files data](https://genome.med.nyu.edu/public/tsirigoslab/deep-drug-response/), [R code](https://genome.med.nyu.edu/public/tsirigoslab/deep-drug-response/)
-
-- [M. Jannesari, M. Habibzadeh, H. Aboulkheyr, P. Khosravi, O. Elemento, M. Totonchi, and I. Hajirasouliha. “Breast Cancer Histopathological Image Classification: A Deep Learning Approach.” In 2018 IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2018](https://doi.org/10.1109/BIBM.2018.8621307) - Breast cancer image classification. Data from [Stanford Tissue Microarray Database (TMAD)](https://tma.im/cgi-bin/home.pl) and [Breast Cancer Histopathological Database (BreakHis)](https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/), >6K images. Different variants of ResNet and Inception architectures. Data augmentation (resizing, rotation, cropping, flipping). Training details. Classification into malignant and benign, or into subtypes. Can handle images at different magnifications. ResNet performs better. [GitHub repository](https://github.com/MachineLearning4Work/DeepBreastCancer) includes crawler to get images
+- [Machine Learning for Genomics](https://github.com/ML4GLand) - ML4GLand is a community that develops and maintains tools (primarily in Python) for genomics sequence-based machine learning.
 
 ## DL Tools
 
+- <a name="colossalai">[ColossalAI](https://github.com/hpcaitech/ColossalAI)</a> - A Unified Deep Learning System for Big Model Era. Scaling deep learning models using data, pipeline, tensor, and sequence parallelism. 1D, 2D, 2.5D, 3D distributed operators. Examples of each. Written in PyTorch, needs a configuration file defining parallelism. Benchmarked against DeepSpeed, Megatron-LM. <details>
+  <summary>Paper</summary>
+  Li, Shenggui, Hongxin Liu, Zhengda Bian, et al. “Colossal-AI: A Unified Deep Learning System for Large-Scale Parallel Training.” In Proceedings of the 52nd International Conference on Parallel Processing, 766–75. ACM, 2023. https://doi.org/10.1145/3605573.3605613.
+</details>
+
+- <a name="pennai">[PennAI](https://github.com/EpistasisLab/pennai)</a> - AI-Driven Data Science, entry-level machine learning interface for non-experts. <details>
+  <summary>Paper</summary>
+  Olson, Randal S., Moshe Sipper, William La Cava, et al. “A System for Accessible Artificial Intelligence.” In Genetic Programming Theory and Practice XV, 121–34. Springer, 2018. https://doi.org/10.1007/978-3-319-90512-9_8.
+</details>
+
 - [Interactive_Tools](https://github.com/Machine-Learning-Tokyo/Interactive_Tools) - Interactive Tools for Machine Learning, Deep Learning and Math. Play with deep neural network in browser
 
-- [ivy](https://github.com/unifyai/ivy) - The Unified Machine Learning Framework supporting JAX, TensorFlow, PyTorch, MXNet, and Numpy. Python module. [Documentation](https://lets-unify.ai/ivy/index.html)
+- <a name="ivy">[ivy](https://github.com/unifyai/ivy)</a> - The Unified Machine Learning Framework supporting JAX, TensorFlow, PyTorch, MXNet, and NumPy. Python module. [Documentation](https://lets-unify.ai/ivy/index.html)
 
-- [keras](https://github.com/keras-team/keras) - Deep Learning for humans [http://keras.io/](http://keras.io/)
+- <a name="keras">[keras](https://github.com/keras-team/keras)</a> - Deep Learning for humans [http://keras.io/](http://keras.io/)
 
-- [MXNet-Gluon-Style-Transfer](https://github.com/StacyYang/MXNet-Gluon-Style-Transfer) - neural artistic style transfer using MXNet. PyTorch and Torch implementations available
+- <a name="mxnet-gluon-style-transfer">[MXNet-Gluon-Style-Transfer](https://github.com/StacyYang/MXNet-Gluon-Style-Transfer)</a> - neural artistic style transfer using MXNet. PyTorch and Torch implementations available
 
 - [openai.com](https://openai.com) - GPT-3 Access Without the Wait (API access to GPT-3)
 
-- [OpenCV](https://opencv.org/) - Open Source Computer Vision library. [GitHub](https://github.com/opencv/opencv), [opencv-python](https://github.com/opencv/opencv-python) - CPU-only OpenCV packages for Python. [Documentation](https://docs.opencv.org/4.x/index.html). [Video](https://youtu.be/Z846tkgl9-U) - 3h OpenCV crash course
+- <a name="opencv">[OpenCV](https://opencv.org/)</a> - Open Source Computer Vision library. [GitHub](https://github.com/opencv/opencv), [opencv-python](https://github.com/opencv/opencv-python) - CPU-only OpenCV packages for Python. [Documentation](https://docs.opencv.org/4.x/index.html). [Video](https://youtu.be/Z846tkgl9-U) - 3h OpenCV crash course
 
 - [pathology_learning](https://github.com/millett/pathology_learning) - Using traditional machine learning and deep learning methods to predict stuff from TCGA pathology slides
 
-- [ruta](https://github.com/fdavidcl/ruta) - Unsupervised Deep Architechtures in R, autoencoders. Requires Keras and TensorFlow. [Book](https://ruta.software/)
+- <a name="ruta">[ruta](https://github.com/fdavidcl/ruta)</a> - Unsupervised Deep Architectures in R, autoencoders. Requires [Keras](#keras) and TensorFlow. [Book](https://ruta.software/)
 
-- [tensor2tensor](https://github.com/tensorflow/tensor2tensor) - Library of deep learning models and datasets designed to make deep learning more accessible and accelerate ML research
+- <a name="tensor2tensor">[tensor2tensor](https://github.com/tensorflow/tensor2tensor)</a> - Library of deep learning models and datasets designed to make deep learning more accessible and accelerate ML research
 
-- [Janggu](https://github.com/BIMSBbioinfo/janggu) - deep learning interface to genomic data (FASTA, BAM, BigWig, BED, GFF). Numpy-like Bioseq and Cover objects accessable by Keras. Includes model evaluation and interpretation features. [Pypi](https://pypi.org/project/janggu/), [Docs](https://janggu.readthedocs.io/en/latest/), [Janggu - Deep learning for genomics](https://www.biorxiv.org/content/10.1101/700450v2)
+- <a name="ludwig">[Ludwig](http://ludwig.ai)</a> is a toolbox built on top of TensorFlow that allows to train and test deep learning models without the need to write code. [GitHub](https://github.com/uber/ludwig)
 
-- [maui](https://github.com/bimsbbioinfo/maui) - Multi-omics Autoencoder Integration. Latent factors from different data types (stacked variational autoencoders), and their clustering, testing for association with survival. Tested vs. latent factors extracted using Multifactor Analysis (MFA) and iCluster+, on TCGA colorectal cancer RNA-seq, SNPs, CNVs. [Evaluation of Colorectal Cancer Subtypes and Cell Lines Using Deep Learning](https://www.life-science-alliance.org/content/2/6/e201900517)
-
-- [Ludwig](http://ludwig.ai) is a toolbox built on top of TensorFlow that allows to train and test deep learning models without the need to write code. [GitHub](https://github.com/uber/ludwig)
-
-- [Mask_RCNN](https://github.com/matterport/Mask_RCNN) - Mask R-CNN for object detection and instance segmentation on Keras and TensorFlow
-
-- [PennAI](https://github.com/EpistasisLab/pennai) - AI-Driven Data Science, entry-level machine learning interface for non-experts. [A System for Accessible Artificial Intelligence](https://arxiv.org/abs/1705.00594)
+- <a name="mask-rcnn">[Mask_RCNN](https://github.com/matterport/Mask_RCNN)</a> - Mask R-CNN for object detection and instance segmentation on [Keras](#keras) and TensorFlow
 
 ### Auto ML
 
-- [autokeras](https://github.com/keras-team/autokeras) - Keras-based AutoML library for deep learning. [Tutorials](https://autokeras.com/tutorial/overview/) for image/text/data classification/regression
+- <a name="tpot">[TPOT](http://epistasislab.github.io/tpot/)</a> - A Python Automated Machine Learning tool that optimizes machine learning pipelines using genetic programming. Simplified interface to many machine learning algorithms. <details>
+  <summary>Paper</summary>
+  Le, Trang T., Weixuan Fu, and Jason H. Moore. “Scaling Tree-Based Automated Machine Learning to Biomedical Big Data with a Feature Set Selector.” Bioinformatics 36, no. 1 (2020): 250–56. https://doi.org/10.1093/bioinformatics/btz470.
+</details>
 
-- [ClearML](https://github.com/allegroai/clearml) - Auto-Magical Suite of tools (Python) to streamline your ML workflow Experiment Manager, MLOps and Data-Management. [Documentation](https://clear.ml/docs/latest/docs/), [Youtube channel](https://www.youtube.com/c/ClearML/videos)
+- <a name="autokeras">[autokeras](https://github.com/keras-team/autokeras)</a> - [Keras](#keras)-based AutoML library for deep learning. [Tutorials](https://autokeras.com/tutorial/overview/) for image/text/data classification/regression
 
-- [nni](https://github.com/microsoft/nni/) - An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. [Documentation](https://nni.readthedocs.io/en/stable/)
+- <a name="clearml">[ClearML](https://github.com/allegroai/clearml)</a> - Auto-Magical Suite of tools (Python) to streamline your ML workflow: Experiment Manager, MLOps and Data-Management. [Documentation](https://clear.ml/docs/latest/docs/), [YouTube channel](https://www.youtube.com/c/ClearML/videos)
 
-- [TPOT](http://epistasislab.github.io/tpot/) - A Python Automated Machine Learning tool that optimizes machine learning pipelines using genetic programming. Simplified interface to many machine learning algorithms. [Scaling Tree-Based Automated Machine Learning to Biomedical Big Data with a Feature Set Selector](https://doi.org/10.1093/bioinformatics/btz470)
+- <a name="nni">[nni](https://github.com/microsoft/nni/)</a> - An open source AutoML toolkit to automate the machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. [Documentation](https://nni.readthedocs.io/en/stable/)
 
 ### DL models
+
+- <a name="tabpfn">[TabPFN](https://github.com/PriorLabs/tabpfn-client)</a> - the Tabular Prior-data Fitted Network, a tabular foundational model (generative transformer-based), outperforms other models, excels on small datasets but scalable, fast. Classification or regression problems. Leverages in-context learning (ICL), generates a large corpus of synthetic tabular datasets (prior in Bayesian terms, approach based on structural causal models, SCMs) and then trains a self-attention-based transformer neural network. Pre-training - predict masked targets of all synthetic datasets. Z-normalization of inputs. Sample-specific learning, feature-specific attention attending to features across samples, invariant to the order of samples and features. Tested on two benchmark datasets, AutoML benchmark and OpenML-CTR23, outperforms XGBoost, CatBoost, random forest. Approaches for interpretation. Python implementation. <details>
+  <summary>Paper</summary>
+  Hollmann, Noah, Samuel Müller, Lennart Purucker, et al. “Accurate Predictions on Small Data with a Tabular Foundation Model.” Nature 637, no. 8045 (2025): 319–26. https://doi.org/10.1038/s41586-024-08328-6.
+</details>
+
+- <a name="kipoi">[Kipoi](https://kipoi.org/)</a> - a model zoo for genomics. Examples of transfer learning, predicting pathogenic variants, TFBSs. [GitHub repo](https://github.com/kipoi/kipoi) <details>
+  <summary>Paper</summary>
+  Avsec, Žiga, Roman Kreuzhuber, Johnny Israeli, et al. “The Kipoi Repository Accelerates Community Exchange and Reuse of Predictive Models for Genomics.” Nature Biotechnology 37, no. 6 (2019): 592–600. https://doi.org/10.1038/s41587-019-0140-0.
+</details>
 
 - [PyTorch model zoos](https://pytorch.org/docs/stable/torchvision/models.html)
 
@@ -569,26 +642,11 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [Tensorflow model zoos](https://github.com/tensorflow/models)
 
-- [Kipoi](https://kipoi.org/) - a model zoo for genomics. Examples of transfer learning, predicting pathogenic variants, TFBSs. [Avsec et al., “The Kipoi Repository Accelerates Community Exchange and Reuse of Predictive Models for Genomics.”](https://www.nature.com/articles/s41587-019-0140-0), [GitHub repo](https://github.com/kipoi/kipoi) 
-
 - [Caffe Model Zoo](http://caffe.berkeleyvision.org/model_zoo.html)
-
-- [BERT](https://github.com/google-research/bert), Bidirectional Encoder Representations from Transformers, for natural language processing tasks. Model architecture, implemented using TensorFlow. Applications - Masked Language Model, next sentence prediction. Excels in several benchmarks. [Pretrained models and code](https://github.com/google-research/bert). See also [BioBert](https://github.com/dmis-lab/biobert)
-    - Devlin, Jacob, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. “[BERT: Pre-Training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)”
-
-- [DNABERT](https://github.com/jerryji1993/DNABERT) - pre-trained Bidirectional Encoder Representation from Transformers (BERT) model for DNA sequence, captures contextual information, 512bp window. Input - overlapping k-mer tokens (6-mer perform best). Architecture details (12 transformer encoder layers, learning rate increased then decreased, 120 epochs sufficient), comparison with RNN, CNN, Transformers. Outperforms DeePromoter, PromID, FPROM, FirstEF promoter prediction methods, DeepBind, DeepSEA, Basset, DeepSite, DanQ, DESSO on  on TFBS prediction. Pretrained on 10-510-long sequences, to predict missing nucleotides. Fine-tuned for promoter region prediction, transcription factor binding sites, splicing sites, genetic variants. visualization of learned attention patterns. [CLS] classification token at the beginning of sequence, [SEP] at the end. Visualization of attention scores. [Supplementary material](https://doi.org/10.1093/bioinformatics/btab083) contains detailed description of the model's architecture, input data, training, evaluation, various case scenarios, visualization. [Bringing BERT to the field](https://towardsdatascience.com/bringing-bert-to-the-field-how-to-predict-gene-expression-from-corn-dna-9287af91fcf8) blog post contains more details and links to transformer resources. <details>
-  <summary>Paper</summary>
-  Ji, Yanrong, Zhihan Zhou, Han Liu, and Ramana V Davuluri. “[DNABERT: Pre-Trained Bidirectional Encoder Representations from Transformers Model for DNA-Language in Genome](https://doi.org/10.1093/bioinformatics/btab083).” Bioinformatics, (August 9, 2021) 
-</details>
-
-- [TabPFN](https://github.com/PriorLabs/tabpfn-client) - the Tabular Prior-data Fitted Network, a tabular foundational model (generative transformer-based), outperforms other models, excels on small datasets but scalable, fast. Classification or regression problems Leverages in-context learning (ICL), generates a large corpus of synthetic tabular datasets (prior in Bayesian terms, approach based on structural causal models, SCMs) and then train a self-attention-based transformer neural network. Pre-training - predict masked targets of all synthetic datasets. Z-normalization of inputs. Sample-specific learning, feature-specific attention attending to features across samples, invariant to the order of samples and features. Tested on two benchmark datasets, AutoML benchmark and OpenML-CTR23, outperforms XGBoost, CatBoost, random forest. Approaches for interpretation. Python implementation. <details>
-  <summary>Paper</summary>
-  Hollmann, N., Müller, S., Purucker, L. et al. Accurate predictions on small data with a tabular foundation model. Nature 637, 319–326 (2025). https://doi.org/10.1038/s41586-024-08328-6
-</details>
 
 - [folding_tools](https://github.com/biolists/folding_tools) - a collection of protein folding tools
 
-- [progressive_growing_of_gans](https://github.com/tkarras/progressive_growing_of_gans) - Progressive Growing of GANs for Improved Quality, Stability, and Variation — Official TensorFlow implementation of the ICLR 2018 paper
+- <a name="progan">[progressive_growing_of_gans](https://github.com/tkarras/progressive_growing_of_gans)</a> - Progressive Growing of GANs for Improved Quality, Stability, and Variation — Official TensorFlow implementation of the ICLR 2018 paper
 
 ### DL projects
 
@@ -598,22 +656,21 @@ JAX is a combination of Automatic Differentiation and XLA (Accelerated Linear AL
 
 - [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services.
 
-- [DeepSearch](https://ds4sd.github.io/) - extracts and structures data from PDF documents in four steps: Parse, Interpret, Index, and Integrate. Parses tables, images, paragraphs, output in json. [deepsearch-toolkit](https://github.com/ds4sd/deepsearch-toolkit) - Python interface to the DeepSearch platform for new knowledge explorations and discoveries, [Documentation](https://ds4sd.github.io/deepsearch-toolkit/). 
+- <a name="deepsearch">[DeepSearch](https://ds4sd.github.io/)</a> - extracts and structures data from PDF documents in four steps: Parse, Interpret, Index, and Integrate. Parses tables, images, paragraphs, output in json. [deepsearch-toolkit](https://github.com/ds4sd/deepsearch-toolkit) - Python interface to the DeepSearch platform for new knowledge explorations and discoveries, [Documentation](https://ds4sd.github.io/deepsearch-toolkit/). 
 
-- [bert-finetuning-catalyst](https://github.com/Yorko/bert-finetuning-catalyst) - Code for BERT classifier finetuning for multiclass text classification, code and video, by 
-Yury Kashnitsky
+- [bert-finetuning-catalyst](https://github.com/Yorko/bert-finetuning-catalyst) - Code for BERT classifier finetuning for multiclass text classification, code and video, by Yury Kashnitsky
 
 - [Deeplearning-digital-pathology](https://github.com/zhaoxuanma/Deeplearning-digital-pathology) - Python code demonstrating image classification using Keras with Caffe or TensorFlow backend, image manipulation utilities
 
 - [Weights & Biases Gallery of Curated machine learning reports](https://app.wandb.ai/gallery) - selected examples with code
+
 - [Machine learning lessons and teaching projects designed for engineers](https://github.com/lukas/ml-class) - GitHub repo by Lukas Biewald, the founder of Weights and Biases. Code and video tutorials
+
 - [Weights & Biases GitHub examples of deep learning projects](https://github.com/wandb/examples)
 
 - [neuralart_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) - Implementation of "A Neural Algorithm of Artistic Style" by Tensorflow
 
 - [MyGirlGPT](https://github.com/Synthintel0/MyGirlGPT) - a personal AI girlfriend running on a local server. Telegram chatbot integration. Voice messages, photos. 
-
-- [openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the [OpenAI](https://openai.com/) API. GPT-3, DALL-E2, other models.
 
 - [practical-ml](https://github.com/eugenesiow/practical-ml) - Learn by experimenting on state-of-the-art machine learning models and algorithms with Jupyter Notebooks. Computer vision, NLP, speech, notebooks open in Colab.
 
@@ -621,27 +678,30 @@ Yury Kashnitsky
 
 ### Language models
 
-[ChatGPT](https://chatgpt.com/), [Gemini](https://gemini.google.com/app), [NotebookLM](https://notebooklm.google.com/), [Claude](https://claude.ai/new), [DeepSeek](https://chat.deepseek.com/), [Together.ai](https://chat.together.ai/), [Kimi](https://www.kimi.com/), [Qwen](https://chat.qwenlm.ai/), [Grok](https://grok.com/chat), [OpenRouter](https://openrouter.ai/), [Groq](https://groq.com/), [Storm](https://storm.genie.stanford.edu/), [[Perplexity.ai](https://www.perplexity.ai/), [Suna](https://github.com/kortix-ai/suna), [MiniMax](https://agent.minimax.io/), [Stackoverflow.ai](https://stackoverflow.ai/)
+[ChatGPT](https://chatgpt.com/), [Gemini](https://gemini.google.com/app), [NotebookLM](https://notebooklm.google.com/), [Claude](https://claude.ai/new), [DeepSeek](https://chat.deepseek.com/), [Together.ai](https://chat.together.ai/), [Kimi](https://www.kimi.com/), [Qwen](https://chat.qwenlm.ai/), [Grok](https://grok.com/chat), [OpenRouter](https://openrouter.ai/), [Groq](https://groq.com/), [Storm](https://storm.genie.stanford.edu/), [Perplexity.ai](https://www.perplexity.ai/), [Suna](https://github.com/kortix-ai/suna), [MiniMax](https://agent.minimax.io/), [Stackoverflow.ai](https://stackoverflow.ai/)
+
+- <a name="h2ogpt">[h2ogpt](https://github.com/h2oai/h2ogpt)</a> - open-source GPT with document and image Q&A, 100% private chat, no data leaks, Apache 2.0. [Live demo](https://gpt.h2o.ai/). <details>
+  <summary>Paper</summary>
+  Candel, Arno, Jon McKinney, Philipp Singer, et al. “h2oGPT: Democratizing Large Language Models.” arXiv:2306.08161. Preprint, arXiv, June 16, 2023. https://doi.org/10.48550/arXiv.2306.08161.
+</details>
 
 - [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3
 
-- [awesome-llm-courses](https://github.com/wikit-ai/awesome-llm-courses) - A curated list of awesome online courses about Large Langage Models (LLMs)
+- [awesome-llm-courses](https://github.com/wikit-ai/awesome-llm-courses) - A curated list of awesome online courses about Large Language Models (LLMs)
 
-- [agenticSeek](https://github.com/Fosowl/agenticSeek) - A 100% local alternative to Manus AI, this voice-enabled AI assistant autonomously browses the web, writes code, and plans tasks while keeping all data on your device. Tailored for local reasoning models, it runs entirely on your hardware, ensuring complete privacy and zero cloud dependency.
+- <a name="agenticseek">[agenticSeek](https://github.com/Fosowl/agenticSeek)</a> - A 100% local alternative to Manus AI, this voice-enabled AI assistant autonomously browses the web, writes code, and plans tasks while keeping all data on your device. Tailored for local reasoning models, it runs entirely on your hardware, ensuring complete privacy and zero cloud dependency.
 
-- [chatbox](https://github.com/Bin-Huang/chatbox) - User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)
+- <a name="chatbox">[chatbox](https://github.com/Bin-Huang/chatbox)</a> - User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, [Ollama](#ollama)...)
 
-- [chatgpt-clone](https://github.com/amrrs/chatgpt-clone) - Build Yo'own ChatGPT with OpenAI API & Gradio. A Python app for web browser intercage to ChatGPT.
+- <a name="chatgpt-clone">[chatgpt-clone](https://github.com/amrrs/chatgpt-clone)</a> - Build your own ChatGPT with OpenAI API & Gradio. A Python app for web browser interface to ChatGPT.
 
-- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) - a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. Excellent performance at a fraction of the cost. [Web chatbot](https://chat.deepseek.com/).
+- <a name="deepseek-v3">[DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)</a> - a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. Excellent performance at a fraction of the cost. [Web chatbot](https://chat.deepseek.com/).
 
-- [Emergent](https://app.emergent.sh/) - an LLM model for website/app creation. Uses Claude, ChatGPT, connects to GitHub
-
-- [h2ogpt](https://github.com/h2oai/h2ogpt) - open-source GPT with document and image Q&A, 100% private chat, no data leaks, Apache 2.0 https://arxiv.org/pdf/2306.08161.pdf Live Demo: https://gpt.h2o.ai/
+- <a name="emergent">[Emergent](https://app.emergent.sh/)</a> - an LLM model for website/app creation. Uses Claude, ChatGPT, connects to GitHub
 
 - [Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) - Official code repo for the O'Reilly Book - "[Hands-On Large Language Models](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)" by Jay Alammar and Maarten Grootendorst. PyTorch, Jupyter notebooks, can be opened in Google colab. 
 
-- [litellm](https://github.com/BerriAI/litellm) - Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format - [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, Replicate, Groq]. [Docs](https://docs.litellm.ai/docs/)
+- <a name="litellm">[litellm](https://github.com/BerriAI/litellm)</a> - Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format - [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, Replicate, Groq]. [Docs](https://docs.litellm.ai/docs/)
 
 - [llm-course](https://github.com/mlabonne/llm-course) - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
 
@@ -651,69 +711,95 @@ Yury Kashnitsky
 
 - [LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide) - A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)
 
-- [lobe-chat](https://github.com/lobehub/lobe-chat) -  an open-source, modern-design AI chat framework. Supports Multi AI Providers( OpenAI / Claude 3 / Gemini / Ollama / Azure / DeepSeek), Knowledge Base (file upload / knowledge management / RAG ), Multi-Modals (Vision/TTS/Plugins/Artifacts). One-click FREE deployment of your private ChatGPT/ Claude application.
+- <a name="lobe-chat">[lobe-chat](https://github.com/lobehub/lobe-chat)</a> - an open-source, modern-design AI chat framework. Supports multiple AI providers (OpenAI / Claude 3 / Gemini / [Ollama](#ollama) / Azure / DeepSeek), Knowledge Base (file upload / knowledge management / RAG ), Multi-Modals (Vision/TTS/Plugins/Artifacts). One-click FREE deployment of your private ChatGPT/ Claude application.
 
-- [mlc-llm](https://github.com/mlc-ai/mlc-llm) - Enable everyone to develop, optimize and deploy AI models natively on everyone's devices. [Documentation](https://llm.mlc.ai/docs/)
+- <a name="mlc-llm">[mlc-llm](https://github.com/mlc-ai/mlc-llm)</a> - Enable everyone to develop, optimize and deploy AI models natively on everyone's devices. [Documentation](https://llm.mlc.ai/docs/)
 
-- [nanoGPT](https://github.com/karpathy/nanoGPT) - The simplest, fastest repository for training/finetuning medium-sized GPTs.
+- <a name="nanogpt">[nanoGPT](https://github.com/karpathy/nanoGPT)</a> - The simplest, fastest repository for training/finetuning medium-sized GPTs.
 
-- [ollama](https://github.com/jmorganca/ollama) - Get up and running with Llama 2 and other large language models locally.
+- <a name="ollama">[ollama](https://github.com/jmorganca/ollama)</a> - Get up and running with Llama 2 and other large language models locally.
 
-- [openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API. [Rendered version](https://platform.openai.com/docs/introduction)
+- [openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API. GPT-3, DALL-E2, other models. [Rendered version](https://platform.openai.com/docs/introduction)
 
-- [privateGPT](https://github.com/imartinez/privateGPT) - Interact privately with your documents using the power of GPT, 100% privately, no data leaks.
+- <a name="privategpt">[privateGPT](https://github.com/imartinez/privateGPT)</a> - Interact privately with your documents using the power of GPT, 100% privately, no data leaks.
 
 - [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) - Anthropic's Interactive Prompt Engineering Tutorial
 
-- [Qwen](https://github.com/QwenLM/Qwen) - LLM created by Alibaba Cloud. Transformer-based, lightweight but among top performers. [Website](https://qwenlm.github.io/)
+- <a name="qwen">[Qwen](https://github.com/QwenLM/Qwen)</a> - LLM created by Alibaba Cloud. Transformer-based, lightweight but among top performers. [Website](https://qwenlm.github.io/)
 
-- [Storm](https://storm.genie.stanford.edu/) - An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. [GitHub](https://github.com/stanford-oval/storm)
+- <a name="storm">[Storm](https://storm.genie.stanford.edu/)</a> - An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. [GitHub](https://github.com/stanford-oval/storm)
 
 ### Audio, music, voice
 
-- [abogen](https://github.com/denizsafak/abogen) - Generate audiobooks from EPUBs, PDFs and text with synchronized captions.
+- <a name="vampnet">[vampnet](https://github.com/hugofloresgarcia/vampnet)</a> - music generation with masked transformers. [Supplementary page](https://hugo-does-things.notion.site/VampNet-Music-Generation-via-Masked-Acoustic-Token-Modeling-e37aabd0d5f1493aa42c5711d0764b33) <details>
+  <summary>Paper</summary>
+  Flores García, Hugo, Prem Seetharaman, Rithesh Kumar, and Bryan Pardo. “VampNet: Music Generation via Masked Acoustic Token Modeling.” In Proceedings of the 24th International Society for Music Information Retrieval Conference. ISMIR, 2023. https://doi.org/10.5281/zenodo.10265299.
+</details>
 
-- [buzz](https://github.com/chidiwilliams/buzz) - Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.
+- <a name="jukebox">[Jukebox](https://github.com/openai/jukebox)</a> - music generation neural network. Hierarchical Vector Quantised-Variational AutoEncoder (VQ-VAE) architecture, three separate temporal resolutions. Able to generate singing from lyrics, extend music examples. [Blog post with examples of generated music](https://openai.com/blog/jukebox/) <details>
+  <summary>Paper</summary>
+  Dhariwal, Prafulla, Heewoo Jun, Christine Payne, Jong Wook Kim, Alec Radford, and Ilya Sutskever. “Jukebox: A Generative Model for Music.” arXiv:2005.00341. Preprint, arXiv, April 30, 2020. https://doi.org/10.48550/arXiv.2005.00341.
+</details>
 
-- [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - Convert ebooks to audiobooks with chapters and metadata using dynamic AI models and voice cloning. Supports 1,107+ languages!
+- <a name="abogen">[abogen](https://github.com/denizsafak/abogen)</a> - Generate audiobooks from EPUBs, PDFs and text with synchronized captions.
 
-- [ElevenReader](https://elevenreader.io/) - text to speech converter, for ebooks (EPUB), PDFs, text files. iOS and Android mobile apps.
+- <a name="buzz">[buzz](https://github.com/chidiwilliams/buzz)</a> - Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.
 
-- [Flow Music](https://www.flowmusic.app/) - Google’s AI-powered music creation platform for generation of full songs from prompts, creating AI music videos, remix/split audio, build music tools, and publish/share.
+- <a name="ebook2audiobook">[ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)</a> - Convert ebooks to audiobooks with chapters and metadata using dynamic AI models and voice cloning. Supports 1,107+ languages!
 
-- [insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper) - An opinionated CLI to transcribe Audio files w/ Whisper on-device! Powered by Transformers, Optimum & flash-attn. Transcribe 150 minutes (2.5 hours) of audio in less than 98 seconds - with OpenAI's Whisper Large v3. Blazingly fast transcription is now a reality!
+- <a name="elevenreader">[ElevenReader](https://elevenreader.io/)</a> - text to speech converter, for ebooks (EPUB), PDFs, text files. iOS and Android mobile apps.
 
-- [Jukebox](https://github.com/openai/jukebox) - music generation neural network. Hierarchical Vector Quantised-Variational AutoEncoder (VQ-VAE) architecture, three separate temporal resolutions. Able to generate singing from lyrics, extend music examples. [Dhariwal et al., “Jukebox: A Generative Model for Music.”](https://arxiv.org/abs/2005.00341), [Blog post with examples of generated music](https://openai.com/blog/jukebox/)
+- <a name="flow-music">[Flow Music](https://www.flowmusic.app/)</a> - Google’s AI-powered music creation platform for generation of full songs from prompts, creating AI music videos, remix/split audio, build music tools, and publish/share.
 
-- [june](https://github.com/mezbaul-h/june) - Local voice chatbot for engaging conversations, powered by Ollama, Hugging Face Transformers, and Coqui TTS Toolkit
+- <a name="insanely-fast-whisper">[insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper)</a> - An opinionated CLI to transcribe Audio files w/ Whisper on-device! Powered by Transformers, Optimum & flash-attn. Transcribe 150 minutes (2.5 hours) of audio in less than 98 seconds - with OpenAI's Whisper Large v3. Blazingly fast transcription is now a reality!
 
-- [Magenta](https://github.com/magenta/magenta) - Music and Art Generation with Machine Intelligence
+- <a name="june">[june](https://github.com/mezbaul-h/june)</a> - Local voice chatbot for engaging conversations, powered by [Ollama](#ollama), Hugging Face Transformers, and Coqui TTS Toolkit
 
-- [MINIMAX](https://www.minimax.io/audio) - text-to-speech, music creation. Voice clone, voice design, noise removal.
+- <a name="magenta">[Magenta](https://github.com/magenta/magenta)</a> - Music and Art Generation with Machine Intelligence
 
-- [OpenVoice](https://github.com/myshell-ai/OpenVoice) - voice cloning tool, transfer voice tones to pronounce different words, even in different language.
+- <a name="minimax">[MINIMAX](https://www.minimax.io/audio)</a> - text-to-speech, music creation. Voice clone, voice design, noise removal.
 
-- [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Clone a voice in 5 seconds to generate arbitrary speech in real-time. Learn voice characteristics from a short audio clip and perform text-to-speech conversion using this voice.
+- <a name="openvoice">[OpenVoice](https://github.com/myshell-ai/OpenVoice)</a> - voice cloning tool, transfer voice tones to pronounce different words, even in different language.
 
-- [Project DeepSpeech](https://github.com/mozilla/DeepSpeech) - A TensorFlow implementation of Baidu's DeepSpeech architecture. Transcribe audio data, English model available. [Documentation](https://deepspeech.readthedocs.io/)
+- <a name="real-time-voice-cloning">[Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning)</a> - Clone a voice in 5 seconds to generate arbitrary speech in real-time. Learn voice characteristics from a short audio clip and perform text-to-speech conversion using this voice.
 
-- [SpeechBrain](https://speechbrain.github.io/) - A PyTorch-based Speech Toolkit for speech/speaker recognition, speech enhancement, processing, and more. [GitHub repo](https://github.com/speechbrain/speechbrain)
+- <a name="deepspeech">[Project DeepSpeech](https://github.com/mozilla/DeepSpeech)</a> - A TensorFlow implementation of Baidu's DeepSpeech architecture. Transcribe audio data, English model available. [Documentation](https://deepspeech.readthedocs.io/)
 
-- [Unmute (Kyutai)](https://kyutai.org/next/unmute) - [open source](https://kyutai.org/2025/07/03/tts-unmute-open-source.html) text-to-speech and speech-to-text model, [GitHub](https://github.com/kyutai-labs/delayed-streams-modeling).
+- <a name="speechbrain">[SpeechBrain](https://speechbrain.github.io/)</a> - A PyTorch-based Speech Toolkit for speech/speaker recognition, speech enhancement, processing, and more. [GitHub repo](https://github.com/speechbrain/speechbrain)
 
-- [vampnet](https://github.com/hugofloresgarcia/vampnet) - music generation with masked transformers. [arXiv paper](https://arxiv.org/abs/2307.04686), [supplementary page](https://hugo-does-things.notion.site/VampNet-Music-Generation-via-Masked-Acoustic-Token-Modeling-e37aabd0d5f1493aa42c5711d0764b33)
+- <a name="unmute">[Unmute (Kyutai)](https://kyutai.org/next/unmute)</a> - [open source](https://kyutai.org/2025/07/03/tts-unmute-open-source.html) text-to-speech and speech-to-text model, [GitHub](https://github.com/kyutai-labs/delayed-streams-modeling).
 
-- [VibeVoice](https://microsoft.github.io/VibeVoice/) - VibeVoice is a novel framework designed for generating expressive, long-form, multi-speaker conversational audio, such as podcasts, from text.
+- <a name="vibevoice">[VibeVoice](https://microsoft.github.io/VibeVoice/)</a> - VibeVoice is a novel framework designed for generating expressive, long-form, multi-speaker conversational audio, such as podcasts, from text.
 
-- [voicebox](https://github.com/jamiepine/voicebox) - The open-source voice synthesis studio powered by Qwen3-TTS.
+- <a name="voicebox">[voicebox](https://github.com/jamiepine/voicebox)</a> - The open-source voice synthesis studio powered by [Qwen](#qwen)3-TTS.
 
 ### Image, video, vision
 
-- [PaperBanana](https://dwzhu-pku.github.io/PaperBanana/) - Automating Academic Illustration for AI Scientists. Visual language model trained on NeurIPS diagrams. [GitHub](https://github.com/dwzhu-pku/PaperBanana)
+- <a name="voxtell">[VoxTell](https://github.com/MIC-DKFZ/VoxTell)</a> - text-guided 3D image segmentation (CT, MRI, PET). nnU-Net framework, ResEncL encoder for vision, [Qwen](#qwen)3-Embedding-4B encoder for text, cross-modal integration via a two-layer MLP. Repeated image-text integration through the decoding hierarchy. Loss function promoting this integration. Tested on 158 public datasets with over 62K volumetric scans (Appendix B). Outperforms TotalSegmentator, BioMedParse, Text3dSAM, SegVol, SAT on zero-shot segmentation performance and cross-modality and unseen concept generalization, Mask2Former and MaskFormer on ablation study. <details>
+  <summary>Paper</summary>
+  Rokuss, Maximilian, Moritz Langenberg, Yannick Kirchhoff, et al. “VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation.” In 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 37289–308. IEEE, 2026. https://doi.org/10.1109/CVPR54509.2026.03501.
+</details>
 
-- [Krea](https://www.krea.ai/chat) - image and video generation from text prompt, enhancing image quality, image editing from text prompt.
+- <a name="cogview2">[CogView2](https://github.com/THUDM/CogView2)</a> - text-to-image generation via hierarchical transformers, official code repo. [Example](https://github.com/THUDM/CogView2/files/8553662/big.1.pdf). <details>
+  <summary>Paper</summary>
+  Ding, Ming, Wendi Zheng, Wenyi Hong, and Jie Tang. “CogView2: Faster and Better Text-to-Image Generation via Hierarchical Transformers.” In Advances in Neural Information Processing Systems 35, 16890–902. Curran Associates, 2022. https://doi.org/10.52202/068431-1229.
+</details>
 
-- [Sora](https://openai.com/sora/) - OpenAI's text-to-video generation tool that allows users to create, animate, and remix videos from text prompts, images, and existing videos.
+- <a name="jojogan">[JoJoGAN](https://github.com/mchong6/JoJoGAN)</a> - Official PyTorch repo for JoJoGAN: One Shot Face Stylization. <details>
+  <summary>Paper</summary>
+  Chong, Min Jin, and David Forsyth. “JoJoGAN: One Shot Face Stylization.” In Computer Vision – ECCV 2022, 128–52. Springer, 2022. https://doi.org/10.1007/978-3-031-19787-1_8.
+</details>
+
+- Breast cancer image classification. Data from [Stanford Tissue Microarray Database (TMAD)](https://tma.im/cgi-bin/home.pl) and [Breast Cancer Histopathological Database (BreakHis)](https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/), >6K images. Different variants of ResNet and Inception architectures. Data augmentation (resizing, rotation, cropping, flipping). Training details. Classification into malignant and benign, or into subtypes. Can handle images at different magnifications. ResNet performs better. [GitHub repository](https://github.com/MachineLearning4Work/DeepBreastCancer) includes crawler to get images. <details>
+  <summary>Paper</summary>
+  Jannesari, Mahboubeh, Mehdi Habibzadeh, HamidReza Aboulkheyr, et al. “Breast Cancer Histopathological Image Classification: A Deep Learning Approach.” In 2018 IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2405–12. IEEE, 2018. https://doi.org/10.1109/BIBM.2018.8621307.
+</details>
+
+- <a name="paperbanana">[PaperBanana](https://dwzhu-pku.github.io/PaperBanana/)</a> - Automating Academic Illustration for AI Scientists. Visual language model trained on NeurIPS diagrams. [GitHub](https://github.com/dwzhu-pku/PaperBanana)
+
+- <a name="krea">[Krea](https://www.krea.ai/chat)</a> - image and video generation from text prompt, enhancing image quality, image editing from text prompt.
+
+- <a name="sora">[Sora](https://openai.com/sora/)</a> - OpenAI's text-to-video generation tool that allows users to create, animate, and remix videos from text prompts, images, and existing videos.
 
 - [18 All-Time Classic Open Source Computer Vision Projects for Beginners](https://www.analyticsvidhya.com/blog/2020/09/18-open-source-computer-vision-projects-beginners/) by Analytics Vidhya
 
@@ -723,32 +809,27 @@ Yury Kashnitsky
 
 - [awesome-ai-art-image-synthesis](https://github.com/altryne/awesome-ai-art-image-synthesis) - A list of awesome tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.
 
-- [Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) - Old Photo Restoration (Official PyTorch Implementation)
+- <a name="bringing-old-photos">[Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life)</a> - Old Photo Restoration (Official PyTorch Implementation)
 
-- [CLIP](https://github.com/openai/CLIP) - CLIP (Contrastive Language-Image Pretraining), Predict the most relevant text snippet given an image
+- <a name="clip">[CLIP](https://github.com/openai/CLIP)</a> - CLIP (Contrastive Language-Image Pretraining), Predict the most relevant text snippet given an image
 
-- [CogView2](https://github.com/THUDM/CogView2) - official code repo for paper "CogView2: Faster and Better Text-to-Image Generation via Hierarchical Transformers" ([ArXiv](
-https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/CogView2/files/8553662/big.1.pdf)
+- <a name="cosmos">[Cosmos](https://github.com/NVIDIA/Cosmos)</a> - Cosmos is a world model development platform that consists of world foundation models, tokenizers and video processing pipeline to accelerate the development of Physical AI at Robotics & AV labs. Cosmos is purpose built for physical AI. The Cosmos repository will enable end users to run the Cosmos models, run inference scripts and generate videos. Docker options.
 
-- [Cosmos](https://github.com/NVIDIA/Cosmos) - Cosmos is a world model development platform that consists of world foundation models, tokenizers and video processing pipeline to accelerate the development of Physical AI at Robotics & AV labs. Cosmos is purpose built for physical AI. The Cosmos repository will enable end users to run the Cosmos models, run inference scripts and generate videos. Docker options.
+- <a name="hunyuanvideo">[HunyuanVideo](https://github.com/Tencent/HunyuanVideo)</a> - A Systematic Framework For Large Video Generation Model
 
-- [HunyuanVideo](https://github.com/Tencent/HunyuanVideo) - A Systematic Framework For Large Video Generation Model
+- <a name="dall-e-2">[DALL-E-2](https://openai.com/dall-e-2/)</a> - a new AI system that can create realistic images and art from a description in natural language. [Tweet](https://twitter.com/_serajuddin/status/1520848051728007168?s=20&t=nslwWf9JTPC7QvRCnHNJQw). [How This A.I. Draws Anything You Describe](https://youtu.be/U1cF9QCu1rQ) 16m video by ColdFusion. [HOW DALL-E COULD POWER A CREATIVE REVOLUTION](https://www.theverge.com/23162454/openai-dall-e-image-generation-tool-creative-revolution), The Verge. [DALLE2-pytorch](https://github.com/lucidrains/DALLE2-pytorch) - Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch. [min-dalle](https://github.com/kuprel/min-dalle) - min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch
 
-- [DALL-E-2](https://openai.com/dall-e-2/) - a new AI system that can create realistic images and art from a description in natural language. [Tweet](https://twitter.com/_serajuddin/status/1520848051728007168?s=20&t=nslwWf9JTPC7QvRCnHNJQw). [How This A.I. Draws Anything You Describe](https://youtu.be/U1cF9QCu1rQ) 16m video by ColdFusion. [HOW DALL-E COULD POWER A CREATIVE REVOLUTION](https://www.theverge.com/23162454/openai-dall-e-image-generation-tool-creative-revolution), The Verge. [DALLE2-pytorch](https://github.com/lucidrains/DALLE2-pytorch) - Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch. [min-dalle](https://github.com/kuprel/min-dalle) - min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch
+- <a name="deep-live-cam">[Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)</a> - real time face swap and one-click video deepfake with only a single image. 
 
-- [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - real time face swap and one-click video deepfake with only a single image. 
+- <a name="gfpgan">[Photo restoration with GFP-GAN](https://github.com/TencentARC/GFPGAN)</a> - GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration. [Online version](https://app.baseten.co/apps/QPp4nPE/operator_views/RqgOnqV)
 
-- [JoJoGAN](https://github.com/mchong6/JoJoGAN) - Official PyTorch repo for JoJoGAN: One Shot Face Stylization. [Arxiv](https://arxiv.org/abs/2112.11641)
+- <a name="reve">[Reve](https://app.reve.com/)</a> - image editing model
 
-- [Photo restoration with GFP-GAN](https://github.com/TencentARC/GFPGAN) - GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration. [Online version](https://app.baseten.co/apps/QPp4nPE/operator_views/RqgOnqV)
+- <a name="seedream">[seedream](https://seed.bytedance.com/en/seedream4_0)</a> - advanced image generation/editing model 
 
-- [Reve](https://app.reve.com/) - image editing model
+- <a name="selfie2anime">[Selfie2Anime](https://selfie2anime.com/)</a> online tool and a [GitHub repo](https://github.com/t04glovern/selfie2anime)
 
-- [seedream](https://seed.bytedance.com/en/seedream4_0) - advanced image generation/editing model 
-
-- [Selfie2Anime](https://selfie2anime.com/) online tool and a [GitHub repo](https://github.com/t04glovern/selfie2anime)
-
-- [stablediffusion](https://github.com/Stability-AI/stablediffusion) - High-Resolution Image Synthesis with Latent Diffusion Models
+- <a name="stablediffusion">[stablediffusion](https://github.com/Stability-AI/stablediffusion)</a> - High-Resolution Image Synthesis with Latent Diffusion Models
 
 - [VGG](https://www.robots.ox.ac.uk/~vgg/) - Visual Geometry Group. Large source of image datasets. Also, practicals, demos, software, publications, more.
 
@@ -762,18 +843,11 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [CSrankings](https://github.com/emeryberger/CSrankings) - A web app for ranking computer science departments according to their research output in selective venues, and for finding active faculty across a wide range of areas. [Website](https://csrankings.org/#/index?all&us)
 
-- [ColossalAI](https://github.com/hpcaitech/ColossalAI) - A Unified Deep Learning System for Big Model Era. Scaling deep learning models using data, pipeline, tensor, and sequence parallelism. 1D, 2D, 2.5D, 3D distributed operators. Examples of each. Written in PyTorch, needs a configuration file defining parallelism. Benchmarked against DeepSpeed, Megatron-LM. <details>
-  <Summary>Paper</Summary>
-  Li, Shenggui, Jiarui Fang, Zhengda Bian, Hongxin Liu, Yuliang Liu, Haichen Huang, Boxiang Wang, and Yang You. “Colossal-AI: A Uniﬁed Deep Learning System For Large-Scale Parallel Training,” n.d.
-</details>
-
 - [Elvis Saravia](https://github.com/omarsar) - machine learning researcher at Facebook AI, [Twitter account](https://twitter.com/omarsar0) to follow. His [starred repos](https://github.com/omarsar?tab=stars) are gold.
 
-- [traingenerator.jrieke.com](https://traingenerator.jrieke.com) - A web app to generate template code for machine learning. [GitHub](https://github.com/jrieke/traingenerator), [Tweet](https://twitter.com/jrieke/status/1343587198671720449?s=20)
+- <a name="traingenerator">[traingenerator.jrieke.com](https://traingenerator.jrieke.com)</a> - A web app to generate template code for machine learning. [GitHub](https://github.com/jrieke/traingenerator), [Tweet](https://twitter.com/jrieke/status/1343587198671720449?s=20)
 
 - [Deep-learning-in-cloud](https://github.com/zszazi/Deep-learning-in-cloud) - List of deep learning cloud providers
-
-- [Deep learning resources](https://www.nature.com/articles/s41588-018-0295-5/tables/1) - (cloud) platforms, software, educational resources. From [Zou et al., “A Primer on Deep Learning in Genomics.”](https://www.nature.com/articles/s41588-018-0295-5)
 
 - [Collections of GitHub repositories of deep learning projects, Analytics Vidhya](https://www.analyticsvidhya.com/blog/category/github/?utm_source=blog&utm_medium=6-open-source-data-science-projects-try-home)
 
@@ -789,7 +863,7 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [Machine-Learning-Figures](https://github.com/Neuraxio/Machine-Learning-Figures) - images of most representative concepts and diagrams for machine- and deep learning.
 
-- [TorchDR](https://github.com/TorchDR/TorchDR) - PyTorch Dimensionality Reduction
+- <a name="torchdr">[TorchDR](https://github.com/TorchDR/TorchDR)</a> - PyTorch Dimensionality Reduction
 
 # Awesome Machine learning
 
@@ -815,7 +889,6 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [machine-learning-notes](https://github.com/rasbt/machine-learning-notes) - Collection of useful machine learning codes and snippets, Jupyter notebooks, by [Sebastian Raschka](https://github.com/rasbt). 
 
-
 ## ML Books
 
 - [AI-pdf-books](https://github.com/MinhNguyenDS/AI-pdf-books) - The AI/Data book repository for AI Engineers, ML Engineers, LLMOps, MLOps, and Data Scientists
@@ -824,7 +897,7 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [Mathematics for Machine Learning](https://mml-book.github.io), 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. 
 
-- [Linear_Algebra_With_Python](https://github.com/MacroAnalyst/Linear_Algebra_With_Python) - Lecture Notes for Linear Algebra Featuring Python. These lecture notes are intended for introductory linear algebra courses, suitable for university students, programmers, data analysts, algorithmic traders and etc.
+- [Linear_Algebra_With_Python](https://github.com/MacroAnalyst/Linear_Algebra_With_Python) - Lecture Notes for Linear Algebra Featuring Python. These lecture notes are intended for introductory linear algebra courses, suitable for university students, programmers, data analysts, algorithmic traders, etc.
 
 - [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf) by Garrett Thomas. [Tweet](https://twitter.com/svpino/status/1346442575557758976?s=20)
 
@@ -834,27 +907,23 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [ciml](https://github.com/hal3/ciml) - book "A Course in Machine Learning". [Online version](http://ciml.info/)
 
-- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) book by Christoph Molnar, A Guide for Making Black Box Models Explainable. [LearnPub](https://leanpub.com/interpretable-machine-learning)
+- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) book by Christoph Molnar, A Guide for Making Black Box Models Explainable. [Leanpub](https://leanpub.com/interpretable-machine-learning)
 
 - [Introduction to Machine Learning](http://robotics.stanford.edu/people/nilsson/mlbook.html) book by Nils Nilsson, free PDF
 
 - [hands-on-machine-learning-with-r](https://github.com/koalaverse/hands-on-machine-learning-with-r) - Hands-on Machine Learning with R: An applied book covering the fundamentals of machine learning with R. [Supplementary material](https://github.com/koalaverse/homlr), [Online version](https://bradleyboehmke.github.io/HOML/)
 
-- [mit-deep-learning-book-pdf](https://github.com/janishar/mit-deep-learning-book-pdf) - MIT Deep Learning Book, PDF of the original http://www.deeplearningbook.org/ book. 
-
 - [ML_for_Hackers](https://github.com/johnmyleswhite/ML_for_Hackers) - Code accompanying the book "[Machine Learning for Hackers](http://shop.oreilly.com/product/0636920018483.do)"
 
-- [rtemis](https://github.com/egenn/rtemis) - Advanced Machine Learning and Visualization in R. [Book](https://rtemis.netlify.com/)
+- <a name="rtemis">[rtemis](https://github.com/egenn/rtemis)</a> - Advanced Machine Learning and Visualization in R. [Book](https://rtemis.netlify.com/)
 
 - [Feature Engineering and Selection: A Practical Approach for Predictive Models](https://bookdown.org/max/FES/) by Kuhn and Johnson, [GitHub](https://github.com/topepo/FES)
-
-
 
 ## ML Courses & Tutorials
 
 - [Harvard CS50 (2023)](https://youtu.be/LfaMVlDaQ24?feature=shared) – Full Computer Science University Course. An introduction to the intellectual enterprises of computer science and the art of programming. 26h video.
 
-- [Machine Learning 2021](https://bioinformaticsdotca.github.io/MLE_2021) - a seven-module course covering basics of machine learning, by Bioinformatics.ca. [Youtube playlist](https://www.youtube.com/playlist?list=PL3izGL6oi0S_zXasgxccctQLNhIyVT_5o), [Course material on Google Drive](https://drive.google.com/drive/folders/1YBI_ellYJ7AKl2O1Y1glIqFxALjG2WPh)
+- [Machine Learning 2021](https://bioinformaticsdotca.github.io/MLE_2021) - a seven-module course covering basics of machine learning, by Bioinformatics.ca. [YouTube playlist](https://www.youtube.com/playlist?list=PL3izGL6oi0S_zXasgxccctQLNhIyVT_5o), [Course material on Google Drive](https://drive.google.com/drive/folders/1YBI_ellYJ7AKl2O1Y1glIqFxALjG2WPh)
 
 - [Full Stack Deep Learning](https://course.fullstackdeeplearning.com) - from development to deployment of machine learning methods
 
@@ -872,9 +941,9 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [Data-Analysis-and-Machine-Learning-Projects](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects) - Randy Olson's data analysis and machine learning projects
 
-- [google-interview-university]((https://github.com/jwasham/google-interview-university)) - List of ML/CS courses. A complete daily plan for studying to become a Google software engineer
+- [google-interview-university](https://github.com/jwasham/google-interview-university) - List of ML/CS courses. A complete daily plan for studying to become a Google software engineer
 
-- [H2O-3](https://github.com/h2oai/h2o-3) - The third version of H2OAI - Open Source Fast Scalable Machine Learning Platform For Smarter Applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked Ensembles, Automatic Machine Learning (AutoML), etc.
+- <a name="h2o-3">[H2O-3](https://github.com/h2oai/h2o-3)</a> - The third version of H2OAI - Open Source Fast Scalable Machine Learning Platform For Smarter Applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked Ensembles, Automatic Machine Learning (AutoML), etc.
 
 - [machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) - A complete daily plan for studying to become a machine learning engineer
 
@@ -886,7 +955,7 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Open Machine Learning course mlcourse.ai, 2018 English version. [Online version](https://mlcourse.ai), [Video](https://www.youtube.com/watch?v=QKTuw4PNOsU&list=PLVlY_7IJCMJeRfZ68eVfEcu-UcN9BbwiX)
 
-- [MLfromscratch](https://github.com/patrickloeber/MLfromscratch) - Machine Learning algorithm implementations from scratch. [Youtube videos](https://www.youtube.com/playlist?list=PLqnslRFeH2Upcrywf-u2etjdxxkL8nl7E)
+- [MLfromscratch](https://github.com/patrickloeber/MLfromscratch) - Machine Learning algorithm implementations from scratch. [YouTube videos](https://www.youtube.com/playlist?list=PLqnslRFeH2Upcrywf-u2etjdxxkL8nl7E)
 
 - [MTH594_MachineLearning](https://github.com/diefimov/MTH594_MachineLearning) - The materials for the course MTH 594 Advanced data mining: theory and applications (Dmitry Efimov, American University of Sharjah)
 
@@ -897,7 +966,6 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 - [supervised-ML-case-studies-course](https://github.com/juliasilge/supervised-ML-case-studies-course) - Supervised machine learning case studies in R. [Book](https://supervised-ml-course.netlify.com/)
 
 - [useR-machine-learning-tutorial](https://github.com/ledell/useR-machine-learning-tutorial) - useR! 2016 Tutorial: Machine Learning Algorithmic Deep Dive. IPython notebooks running R kernel
-
 
 ## ML Videos
 
@@ -915,25 +983,36 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 ## ML Papers
 
-- Whalen, Sean, Jacob Schreiber, William S. Noble, and Katherine S. Pollard. “Navigating the Pitfalls of Applying Machine Learning in Genomics.” Nature Reviews Genetics 23, no. 3 (March 2022): 169–81. https://doi.org/10.1038/s41576-021-00434-9. - Five machine learning problems in genomics, distributional differences, dependency structure, confounding variables, information leakage, unbalanced data. Description, examples, solutions.
+- Five machine learning problems in genomics, distributional differences, dependency structure, confounding variables, information leakage, unbalanced data. Description, examples, solutions. <details>
+  <summary>Paper</summary>
+  Whalen, Sean, Jacob Schreiber, William S. Noble, and Katherine S. Pollard. “Navigating the Pitfalls of Applying Machine Learning in Genomics.” Nature Reviews Genetics 23, no. 3 (2022): 169–81. https://doi.org/10.1038/s41576-021-00434-9.
+</details>
 
-- Domingos, Pedro. “A Few Useful Things to Know about Machine Learning.” Communications of the ACM 55, no. 10 (October 1, 2012): 78. https://doi.org/10.1145/2347736.2347755. Twelve lessons for machine learning. Overview of machine learning problems and algorithms, problem of overfitting, causes and solutions, curse of dimensionality, issues with high-dimensional data, feature engineering, bagging, boosting, stacking, model sparsity. [Video lectures](https://www.youtube.com/user/UWCSE/playlists?shelf_id=16&sort=dd&view=50)
+- Twelve lessons for machine learning. Overview of machine learning problems and algorithms, problem of overfitting, causes and solutions, curse of dimensionality, issues with high-dimensional data, feature engineering, bagging, boosting, stacking, model sparsity. [Video lectures](https://www.youtube.com/user/UWCSE/playlists?shelf_id=16&sort=dd&view=50). <details>
+  <summary>Paper</summary>
+  Domingos, Pedro. “A Few Useful Things to Know about Machine Learning.” Communications of the ACM 55, no. 10 (2012): 78–87. https://doi.org/10.1145/2347736.2347755.
+</details>
 
 ## ML Tools
 
-- [mlr3](https://mlr3.mlr-org.com/) - Machine learning in R R package, the unified interface to classification, regression, survival analysis, and other machine learning tasks. [GitHub repo](https://github.com/mlr-org/mlr3), [mlr3gallery](https://mlr3gallery.mlr-org.com/) - Examples of problems and code solutions, [mlr3 Manual](https://mlr3book.mlr-org.com/) - mlr3 bookdown. More on the [mlr3 package site](https://github.com/mlr-org/mlr3), including videos
+- <a name="mlr3">[mlr3](https://mlr3.mlr-org.com/)</a> - Machine learning in R, an R package with a unified interface to classification, regression, survival analysis, and other machine learning tasks. [GitHub repo](https://github.com/mlr-org/mlr3), [mlr3gallery](https://mlr3gallery.mlr-org.com/) - Examples of problems and code solutions, [mlr3 Manual](https://mlr3book.mlr-org.com/) - mlr3 bookdown. More on the [mlr3 package site](https://github.com/mlr-org/mlr3), including videos
 
 ## ML Misc
 
+- Best XGBoost settings: "a second xgboost version (xgboost_best) with the best parameter settings that I obtained in on of my publications. These are: nrounds=500, eta=0.0518715, subsample=0.8734055, booster=”gbtree”, max_depth=11, min_child_weight=1.750185, colsample_bytree=0.7126651, colsample_bylevel=0.6375492." From [Is catboost the best gradient boosting R package?](https://www.r-bloggers.com/is-catboost-the-best-gradient-boosting-r-package/) post on r-bloggers.com <details>
+  <summary>Paper</summary>
+  Probst, Philipp, Anne-Laure Boulesteix, and Bernd Bischl. “Tunability: Importance of Hyperparameters of Machine Learning Algorithms.” Journal of Machine Learning Research 20, no. 53 (2019): 1–32. https://www.jmlr.org/papers/v20/18-444.html.
+</details>
+
 - [The Algorithms - R](https://github.com/TheAlgorithms/R) - GitHub repo with code examples of main machine learning algorithms
 
-- [algorithms_in_ipython_notebooks](https://github.com/rasbt/algorithms_in_ipython_notebooks) - A repository with IPython notebooks of algorithms implemented in Python. [https://github.com/rasbt/algorithms_in_ipython_notebooks]
+- [algorithms_in_ipython_notebooks](https://github.com/rasbt/algorithms_in_ipython_notebooks) - A repository with IPython notebooks of algorithms implemented in Python.
 
 - [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) - A collection of research papers on decision, classification and regression trees with implementations
 
 - [Understanding the Bias-Variance Tradeoff](http://scott.fortmann-roe.com/docs/BiasVariance.html) - bias, variance, total error, classic figures and explanation by Scott Fortmann-Roe.
 
-- [lares](https://github.com/laresbernardo/lares) - R Library for Analytics and Machine Learning
+- <a name="lares">[lares](https://github.com/laresbernardo/lares)</a> - R Library for Analytics and Machine Learning
 
 - [ml_techniques](https://github.com/ShirinG/ml_techniques) - R code for performing typical ML tasks and techniques, e.g., naive Bayes, random forest, by Shirin Glander
 
@@ -945,22 +1024,20 @@ https://doi.org/10.48550/arXiv.2204.14217)), [Example](https://github.com/THUDM/
 
 - [resources_2025](https://github.com/PatWalters/resources_2025) - Machine Learning in Drug Discovery Resources 2024
 
-- Best XGBoost settings: "a second xgboost version (xgboost_best) with the best parameter settings that I obtained in on of my [publications](https://arxiv.org/abs/1802.09596). These are: nrounds=500, eta=0.0518715, subsample=0.8734055, booster=”gbtree”, max_depth=11, min_child_weight=1.750185, colsample_bytree=0.7126651, colsample_bylevel=0.6375492." From [Is catboost the best gradient boosting R package?](https://www.r-bloggers.com/is-catboost-the-best-gradient-boosting-r-package/) post on r-bloggers.com
-
 # Material in Chinese
 
 - [Autopilot-Notes](https://github.com/gotonote/Autopilot-Notes) - Autonomous driving notes summarizing the basics, hardware, perception, position, planning, control, product, tools, and manufacturing plan topics.
 
 # Material in Russian
 
-- [GigaChat](https://giga.chat/) - Russian language-focused language model. Based on the mixture of experts (MoE) architecture, GPT-3, 13B parameters. 2 min [Video](https://youtu.be/TDD9av314XY?feature=shared) demo. [Leaderboard](https://mera.a-ai.ru/ru/submits/11273). Alternatives: [YandexGPT5](https://ya.ru/ai/gpt), [Cotype](https://mts.ai/product/cotype/). [GigaAM](https://github.com/salute-developers/GigaAM) for speech processing. Models on [Huggingface](https://huggingface.co/ai-sage/models). @gigachat_bot Telegram bot. <details>
+- <a name="gigachat">[GigaChat](https://giga.chat/)</a> - Russian language-focused language model. Based on the mixture of experts (MoE) architecture, GPT-3, 13B parameters. 2 min [Video](https://youtu.be/TDD9av314XY?feature=shared) demo. [Leaderboard](https://mera.a-ai.ru/ru/submits/11273). Alternatives: [YandexGPT5](https://ya.ru/ai/gpt), [Cotype](https://mts.ai/product/cotype/). [GigaAM](https://github.com/salute-developers/GigaAM) for speech processing. Models on [Huggingface](https://huggingface.co/ai-sage/models). @gigachat_bot Telegram bot. <details>
   <summary>Paper</summary>
-  team, GigaChat, Mamedov Valentin, Evgenii Kosarev, Gregory Leleytner, Ilya Shchuckin, Valeriy Berezovskiy, Daniil Smirnov, et al. “GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture.” arXiv, June 11, 2025. https://doi.org/10.48550/arXiv.2506.09440.
+  Mamedov, Valentin, Evgenii Kosarev, Gregory Leleytner, et al. “GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture.” In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations), 93–106. Association for Computational Linguistics, 2025. https://doi.org/10.18653/v1/2025.acl-demo.10.
 </details>
 
 - [Scientific_graphics_in_python](https://github.com/whitehorn/Scientific_graphics_in_python) - matplotlib for scientific graphics. 3 parts, 13 chapters. By Pavel Shabanov
 
-- [ml-course-hse](https://github.com/esokolov/ml-course-hse) - machine learning course at the Computer Sciences Department, High Schoool of Economy. Multiple years, videos
+- [ml-course-hse](https://github.com/esokolov/ml-course-hse) - machine learning course at the Computer Sciences Department, Higher School of Economics. Multiple years, videos
 
 - [mlcourse_open](https://github.com/Yorko/mlcourse_open) - OpenDataScience Machine Learning course (Both in English and Russian). Python-based ML course, with video lectures. [Video](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl)
 
